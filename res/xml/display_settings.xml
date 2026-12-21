@@ -241,6 +241,13 @@
             android:summary="@string/screen_off_crt_summary"
             android:defaultValue="false" />
 
+        <!-- Prevent accidental wake-up -->
+        <com.android.settings.custom.preference.SystemSettingSwitchPreference
+            android:key="proximity_on_wake"
+            android:title="@string/proximity_wake_title"
+            android:summary="@string/proximity_wake_summary"
+            android:defaultValue="false" />
+
         <ListPreference
             android:key="theme"
             android:title="@string/device_theme"
