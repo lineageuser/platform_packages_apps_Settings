@@ -39,4 +39,10 @@
     <!-- Lock screen: charging details -->
     <string name="lockscreen_charging_details_title">Charging details</string>
     <string name="lockscreen_charging_details_summary">Show the charging current, power and battery temperature on the lock screen</string>
+
+    <!-- Lock screen music visualizer and album art -->
+    <string name="lockscreen_visualizer_title">Music visualizer</string>
+    <string name="lockscreen_visualizer_summary">Show the spectrum of the playing music at the bottom of the lock screen</string>
+    <string name="lockscreen_media_art_title">Album art as wallpaper</string>
+    <string name="lockscreen_media_art_summary">Show the album art of the playing music as the lock screen wallpaper. Hidden when the music is paused</string>
 </resources>
