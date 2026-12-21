@@ -67,4 +67,8 @@
     <!-- Shade header: VoLTE / VoWiFi badge -->
     <string name="shade_ims_status_title">VoLTE and VoWiFi in the shade</string>
     <string name="shade_ims_status_summary">Show whether calls go over VoLTE or Wi-Fi calling next to the carrier name in the expanded notification shade</string>
+
+    <!-- Three-fingers-swipe to screenshot -->
+    <string name="three_finger_gesture">Swipe to screenshot</string>
+    <string name="three_finger_gesture_summary">Swipe down with three fingers to take a screenshot</string>
 </resources>

@@ -65,4 +65,8 @@
     <!-- Shade header: VoLTE / VoWiFi badge -->
     <string name="shade_ims_status_title">VoLTE и VoWiFi в шторке</string>
     <string name="shade_ims_status_summary">Показывать рядом с названием оператора в раскрытой шторке, идут ли звонки через VoLTE или Wi-Fi</string>
+
+    <!-- Three-fingers-swipe to screenshot -->
+    <string name="three_finger_gesture">Скриншот тремя пальцами</string>
+    <string name="three_finger_gesture_summary">Проведите тремя пальцами вниз, чтобы сделать скриншот</string>
 </resources>
