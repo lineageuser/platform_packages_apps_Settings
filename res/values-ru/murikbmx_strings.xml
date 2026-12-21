@@ -13,4 +13,8 @@
     <string name="back_gesture_inset_scale_left_summary">Отключить жест «Назад» с левой стороны экрана</string>
     <string name="back_gesture_inset_scale_right_title">Правый жест назад</string>
     <string name="back_gesture_inset_scale_right_summary">Отключить жест «Назад» с правой стороны экрана</string>
+
+    <!-- Gesture navigation: keyboard space -->
+    <string name="ime_nav_bar_space_hidden_title">Убрать место под клавиатурой</string>
+    <string name="ime_nav_bar_space_hidden_summary">Убрать пустую полосу под клавиатурой. На жест свайпа вверх не влияет</string>
 </resources>

@@ -35,6 +35,17 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="gesture_navigation_extras_category"
+        android:persistent="false">
+
+        <com.android.settings.custom.preference.SecureSettingSwitchPreference
+            android:key="ime_nav_bar_space_hidden"
+            android:title="@string/ime_nav_bar_space_hidden_title"
+            android:summary="@string/ime_nav_bar_space_hidden_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="assistant_gesture_category"
         android:persistent="false"
         android:title="@string/assistant_gesture_category_title">
