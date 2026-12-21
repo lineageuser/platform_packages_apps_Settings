@@ -16,7 +16,7 @@
         <Preference
             android:key="status_bar_settings"
             android:title="@string/status_bar_title"
-            android:summary="@string/status_bar_settings_summary"
+            android:summary="@string/tweaks_status_bar_summary"
             android:fragment="com.android.settings.custom.statusbar.StatusBarSettings" />
 
         <Preference

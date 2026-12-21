@@ -50,7 +50,7 @@
     <string name="tweaks_settings_title">Тонкая настройка</string>
     <string name="tweaks_settings_summary">Строка состояния, кнопки, меню питания</string>
     <string name="tweaks_interface_category_title">Интерфейс</string>
-    <string name="status_bar_settings_summary">Часы, батарея, скорость сети, быстрые настройки</string>
+    <string name="tweaks_status_bar_summary">Часы, батарея, скорость сети, быстрые настройки</string>
     <string name="button_settings_summary">Кнопки питания и громкости, жесты навигации</string>
     <string name="power_menu_summary">Пункты, которые показываются в меню питания</string>
 

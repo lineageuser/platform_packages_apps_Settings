@@ -50,7 +50,7 @@
     <string name="tweaks_settings_title">Tweaks</string>
     <string name="tweaks_settings_summary">Status bar, buttons, power menu</string>
     <string name="tweaks_interface_category_title">Interface</string>
-    <string name="status_bar_settings_summary">Clock, battery, network traffic, quick settings</string>
+    <string name="tweaks_status_bar_summary">Clock, battery, network traffic, quick settings</string>
     <string name="button_settings_summary">Power and volume buttons, navigation gestures</string>
     <string name="power_menu_summary">Choose the items shown in the power menu</string>
 
