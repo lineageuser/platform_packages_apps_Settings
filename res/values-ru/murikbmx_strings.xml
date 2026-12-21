@@ -85,4 +85,8 @@
     <!-- Pure black dark theme -->
     <string name="berry_black_theme_title">Чисто чёрная тема</string>
     <string name="berry_black_theme_summary">Чисто чёрный фон в тёмной теме</string>
+
+    <!-- Heads-up -->
+    <string name="heads_up_notifications_enabled_title">Всплывающие уведомления</string>
+    <string name="heads_up_notifications_enabled_summary">Показывать приоритетные уведомления небольшими всплывающими окнами</string>
 </resources>
