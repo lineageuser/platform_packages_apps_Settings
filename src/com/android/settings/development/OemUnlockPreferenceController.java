@@ -108,8 +108,9 @@ public class OemUnlockPreferenceController extends DeveloperOptionsPreferenceCon
                 confirmEnableOemUnlock();
             }
         } else {
-            mOemLockManager.setOemUnlockAllowedByUser(false);
-            OemLockInfoDialog.show(mFragment);
+            // OEM unlocking is kept permanently allowed on this build: once it is on, it can't
+            // be turned off again (the framework ignores such requests too).
+            return false;
         }
         return true;
     }
@@ -244,7 +245,8 @@ public class OemUnlockPreferenceController extends DeveloperOptionsPreferenceCon
     private boolean enableOemUnlockPreference() {
         boolean isOemUnlockAllowed = Flags.developmentOemUnlockAnrFix()
                 ? mIsOemUnlockAllowedByUserAndCarrier : isOemUnlockAllowedByUserAndCarrier();
-        return !isBootloaderUnlocked() && isOemUnlockAllowed;
+        // Once allowed, OEM unlocking stays on for good on this build, so lock the switch.
+        return !isBootloaderUnlocked() && isOemUnlockAllowed && !isOemUnlockedAllowed();
     }
 
 
