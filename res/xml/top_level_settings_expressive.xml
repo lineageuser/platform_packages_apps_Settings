@@ -152,6 +152,14 @@
             settings:highlightableMenuKey="@string/menu_key_system"/>
 
         <com.android.settings.widget.HomepagePreference
+            android:fragment="com.android.settings.custom.TweaksSettings"
+            android:icon="@drawable/ic_homepage_tweaks"
+            android:key="top_level_tweaks"
+            android:order="-15"
+            android:title="@string/tweaks_settings_title"
+            android:summary="@string/tweaks_settings_summary"/>
+
+        <com.android.settings.widget.HomepagePreference
             android:fragment="com.android.settings.deviceinfo.aboutphone.MyDeviceInfoFragment"
             android:icon="@drawable/ic_homepage_about"
             android:key="top_level_about_device"

@@ -45,4 +45,26 @@
     <string name="lockscreen_visualizer_summary">Show the spectrum of the playing music at the bottom of the lock screen</string>
     <string name="lockscreen_media_art_title">Album art as wallpaper</string>
     <string name="lockscreen_media_art_summary">Show the album art of the playing music as the lock screen wallpaper. Hidden when the music is paused</string>
+
+    <!-- Tweaks page -->
+    <string name="tweaks_settings_title">Tweaks</string>
+    <string name="tweaks_settings_summary">Status bar, buttons, power menu</string>
+    <string name="tweaks_interface_category_title">Interface</string>
+    <string name="status_bar_settings_summary">Clock, battery, network traffic, quick settings</string>
+    <string name="button_settings_summary">Power and volume buttons, navigation gestures</string>
+    <string name="power_menu_summary">Items and advanced restart</string>
+
+    <!-- Status bar: network type over the signal icon -->
+    <string name="status_bar_mobile_type_overlay_title">Small network type icon</string>
+    <string name="status_bar_mobile_type_overlay_summary">Show the network type (LTE, 5G) small over the signal icon in the status bar</string>
+
+    <!-- Status bar: LTE network type icon -->
+    <string name="status_bar_lte_icon_style_title">LTE icon</string>
+    <string name="status_bar_lte_icon_style_carrier">Carrier default</string>
+    <string name="status_bar_lte_icon_style_lte" translatable="false">LTE</string>
+    <string name="status_bar_lte_icon_style_4g" translatable="false">4G</string>
+
+    <!-- Shade header: VoLTE / VoWiFi badge -->
+    <string name="shade_ims_status_title">VoLTE and VoWiFi in the shade</string>
+    <string name="shade_ims_status_summary">Show whether calls go over VoLTE or Wi-Fi calling next to the carrier name in the expanded notification shade</string>
 </resources>

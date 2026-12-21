@@ -45,4 +45,24 @@
     <string name="lockscreen_visualizer_summary">Показывать спектр играющей музыки внизу заблокированного экрана</string>
     <string name="lockscreen_media_art_title">Обложка альбома как обои</string>
     <string name="lockscreen_media_art_summary">Показывать обложку играющей музыки обоями заблокированного экрана. Пропадает, когда музыка на паузе</string>
+
+    <!-- Tweaks page -->
+    <string name="tweaks_settings_title">Тонкая настройка</string>
+    <string name="tweaks_settings_summary">Строка состояния, кнопки, меню питания</string>
+    <string name="tweaks_interface_category_title">Интерфейс</string>
+    <string name="status_bar_settings_summary">Часы, батарея, скорость сети, быстрые настройки</string>
+    <string name="button_settings_summary">Кнопки питания и громкости, жесты навигации</string>
+    <string name="power_menu_summary">Пункты и расширенная перезагрузка</string>
+
+    <!-- Status bar: network type over the signal icon -->
+    <string name="status_bar_mobile_type_overlay_title">Маленький значок типа сети</string>
+    <string name="status_bar_mobile_type_overlay_summary">Показывать тип сети (LTE, 5G) маленьким поверх значка сигнала в строке состояния</string>
+
+    <!-- Status bar: LTE network type icon -->
+    <string name="status_bar_lte_icon_style_title">Значок LTE</string>
+    <string name="status_bar_lte_icon_style_carrier">Как у оператора</string>
+
+    <!-- Shade header: VoLTE / VoWiFi badge -->
+    <string name="shade_ims_status_title">VoLTE и VoWiFi в шторке</string>
+    <string name="shade_ims_status_summary">Показывать рядом с названием оператора в раскрытой шторке, идут ли звонки через VoLTE или Wi-Fi</string>
 </resources>
