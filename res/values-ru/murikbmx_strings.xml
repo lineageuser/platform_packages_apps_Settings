@@ -25,4 +25,18 @@
     <!-- Ignore window secure -->
     <string name="ignore_window_secure_title">Игнорировать флаги безопасности окна</string>
     <string name="ignore_window_secure_summary">Убрать ограничения на скриншоты и записи экрана для всех приложений. Это может быть удобно в некоторых случаях, но может привести к утечкам конфиденциальной информации.</string>
+
+    <!-- Lock screen: extras -->
+    <string name="lockscreen_extras_title">Дополнительно</string>
+
+    <!-- Lock screen: theft protection -->
+    <string name="lockscreen_theft_protection_title">Защита от кражи</string>
+    <string name="lockscreen_power_menu_disabled_title">Выключение только после разблокировки</string>
+    <string name="lockscreen_power_menu_disabled_summary">Просить разблокировать телефон перед показом меню питания на экране блокировки, чтобы украденный телефон нельзя было сразу выключить</string>
+    <string name="lockscreen_qs_disabled_title">Быстрые настройки только после разблокировки</string>
+    <string name="lockscreen_qs_disabled_summary">Скрывать быстрые настройки на экране блокировки, чтобы до разблокировки нельзя было включить режим полёта и другие переключатели</string>
+
+    <!-- Lock screen: charging details -->
+    <string name="lockscreen_charging_details_title">Подробности зарядки</string>
+    <string name="lockscreen_charging_details_summary">Показывать ток, мощность зарядки и температуру батареи на экране блокировки</string>
 </resources>
