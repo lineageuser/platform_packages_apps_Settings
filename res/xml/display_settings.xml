@@ -234,6 +234,13 @@
             android:title="@string/tap_to_wake"
             android:summary="@string/tap_to_wake_summary"/>
 
+        <!-- Old CRT TV screen off effect -->
+        <com.android.settings.custom.preference.SystemSettingSwitchPreference
+            android:key="lineage_screen_off_crt"
+            android:title="@string/screen_off_crt_title"
+            android:summary="@string/screen_off_crt_summary"
+            android:defaultValue="false" />
+
         <ListPreference
             android:key="theme"
             android:title="@string/device_theme"
