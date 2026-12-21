@@ -17,4 +17,8 @@
     <!-- Gesture navigation: keyboard space -->
     <string name="ime_nav_bar_space_hidden_title">Hide space under keyboard</string>
     <string name="ime_nav_bar_space_hidden_summary">Remove the empty bar under the keyboard. The swipe up gesture is not affected</string>
+
+    <!-- Navigation bar hint -->
+    <string name="show_navbar_hint_title">Navigation hint</string>
+    <string name="show_navbar_hint_summary">Show navigation hint bar at the bottom of the screen</string>
 </resources>

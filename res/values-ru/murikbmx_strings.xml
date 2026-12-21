@@ -17,4 +17,8 @@
     <!-- Gesture navigation: keyboard space -->
     <string name="ime_nav_bar_space_hidden_title">Убрать место под клавиатурой</string>
     <string name="ime_nav_bar_space_hidden_summary">Убрать пустую полосу под клавиатурой. На жест свайпа вверх не влияет</string>
+
+    <!-- Navigation bar hint -->
+    <string name="show_navbar_hint_title">Подсказка навигации</string>
+    <string name="show_navbar_hint_summary">Показывать полоску навигации внизу экрана</string>
 </resources>
