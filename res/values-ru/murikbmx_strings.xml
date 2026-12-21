@@ -52,7 +52,7 @@
     <string name="tweaks_interface_category_title">Интерфейс</string>
     <string name="status_bar_settings_summary">Часы, батарея, скорость сети, быстрые настройки</string>
     <string name="button_settings_summary">Кнопки питания и громкости, жесты навигации</string>
-    <string name="power_menu_summary">Пункты и расширенная перезагрузка</string>
+    <string name="power_menu_summary">Пункты, которые показываются в меню питания</string>
 
     <!-- Status bar: network type over the signal icon -->
     <string name="status_bar_mobile_type_overlay_title">Маленький значок типа сети</string>
@@ -86,10 +86,10 @@
     <string name="berry_black_theme_title">Чисто чёрная тема</string>
     <string name="berry_black_theme_summary">Чисто чёрный фон в тёмной теме</string>
 
-    <!-- Buttons: gestures category -->
-    <string name="custom_gestures_category_title">Жесты</string>
-
     <!-- Heads-up -->
     <string name="heads_up_notifications_enabled_title">Всплывающие уведомления</string>
     <string name="heads_up_notifications_enabled_summary">Показывать приоритетные уведомления небольшими всплывающими окнами</string>
+
+    <!-- Buttons: gestures category -->
+    <string name="custom_gestures_category_title">Жесты</string>
 </resources>

@@ -137,5 +137,15 @@
     <string name="long_screenshot_length_10">10 экранов</string>
     <string name="long_screenshot_length_max">Максимально возможная</string>
     <string name="touchscreen_gesture_action_play_pause_music">Воспр. или остановить музыку</string>
+    <string name="power_menu_items_title">Пункты меню выключения</string>
     <string name="power_menu_screenshot_title">Скриншот</string>
+    <string name="power_menu_screenshot_summary">Удерживайте, чтобы выделить область для скриншота</string>
+    <string name="power_menu_airplane_title">Режим полета</string>
+    <string name="power_menu_users_title">Переключение пользователей</string>
+    <string name="power_menu_bug_report_title">Отчет об ошибке</string>
+    <string name="power_menu_bug_report_devoptions_unavailable">Отчеты об ошибках отключены, поскольку не включены настройки для разработчиков</string>
+    <string name="power_menu_bug_report_unavailable_for_user">Отчеты об ошибках отключены для неосновных пользователей.</string>
+    <string name="power_menu_emergency_title">Экстренная ситуация</string>
+    <string name="power_menu_devicecontrols_title">Управление устройством</string>
+    <string name="power_menu_emergency_affordance_enabled">Возможности для экстренных ситуаций включены</string>
 </resources>
