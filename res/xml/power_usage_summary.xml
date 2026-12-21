@@ -89,6 +89,21 @@
             android:title="@string/charging_optimization_title"
             settings:keywords="@string/charge_limit_indexing_keywords"
             settings:controller="com.android.settings.fuelgauge.BatteryChargingOptimizationPrefController" />
+
+        <!-- Slow (5V only) charging -->
+        <SwitchPreferenceCompat
+            android:key="slow_charging"
+            android:title="@string/slow_charging_title"
+            android:summary="@string/slow_charging_summary"
+            settings:controller="com.android.settings.fuelgauge.SlowChargingPreferenceController" />
+
+        <ListPreference
+            android:entries="@array/slow_charging_current_entries"
+            android:entryValues="@array/slow_charging_current_values"
+            android:key="slow_charging_current"
+            android:summary="%s"
+            android:title="@string/slow_charging_current_title"
+            settings:controller="com.android.settings.fuelgauge.SlowChargingCurrentPreferenceController" />
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 
     <com.android.settingslib.widget.UntitledPreferenceCategory

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Show slow (5V only) charging and its input current in Battery. Needs the device's
+         init to apply persist.sys.slow_charge / persist.sys.slow_charge_ma to the charger. -->
+    <bool name="config_show_slow_charging">true</bool>
+
+    <!-- Keep in sync with the charging speed QS tile in SystemUI -->
+    <string-array name="slow_charging_current_values" translatable="false">
+        <item>1000</item>
+        <item>1500</item>
+        <item>1700</item>
+        <item>2000</item>
+    </string-array>
+</resources>

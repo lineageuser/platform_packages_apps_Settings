@@ -95,4 +95,15 @@
 
     <!-- Buttons: gestures category -->
     <string name="custom_gestures_category_title">Gestures</string>
+
+    <!-- Slow charging -->
+    <string name="slow_charging_title">Slow charging</string>
+    <string name="slow_charging_summary">Charge at 5 V with a lower current. Gentler on the battery, but slower</string>
+    <string name="slow_charging_current_title">Charging current</string>
+    <string-array name="slow_charging_current_entries">
+        <item>1 A</item>
+        <item>1.5 A</item>
+        <item>1.7 A</item>
+        <item>2 A</item>
+    </string-array>
 </resources>

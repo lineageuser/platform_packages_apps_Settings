@@ -92,4 +92,15 @@
 
     <!-- Buttons: gestures category -->
     <string name="custom_gestures_category_title">Жесты</string>
+
+    <!-- Slow charging -->
+    <string name="slow_charging_title">Медленная зарядка</string>
+    <string name="slow_charging_summary">Заряжать при 5 В меньшим током. Бережнее для батареи, но дольше</string>
+    <string name="slow_charging_current_title">Ток зарядки</string>
+    <string-array name="slow_charging_current_entries">
+        <item>1 А</item>
+        <item>1,5 А</item>
+        <item>1,7 А</item>
+        <item>2 А</item>
+    </string-array>
 </resources>
