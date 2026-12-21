@@ -117,4 +117,10 @@
     <string name="panic_fingerprint_not_saved">Новый отпечаток не добавлен</string>
     <string name="panic_fingerprint_limit">Добавлено максимальное число отпечатков (%d). Сначала удалите один в разделе «Отпечаток пальца».</string>
     <string name="panic_fingerprint_enroll">Зарегистрировать</string>
+
+    <!-- Battery charged sound -->
+    <string name="charging_complete_sound_title">Батарея заряжена</string>
+    <string name="charging_complete_sound_when_limit">при %1$d%% (лимит зарядки) и 100%%</string>
+    <string name="charging_complete_sound_when_full">при 100%%</string>
+    <string name="charging_complete_sound_silent">Без звука</string>
 </resources>

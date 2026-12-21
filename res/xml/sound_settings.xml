@@ -217,6 +217,15 @@
             android:title="@string/charging_sounds_title"
             android:order="-40"/>
 
+        <!-- Battery charged sound -->
+        <com.android.settings.notification.ChargingCompleteSoundPreference
+            android:key="charging_complete_sound"
+            android:title="@string/charging_complete_sound_title"
+            android:summary="@string/summary_placeholder"
+            android:ringtoneType="notification"
+            android:order="-39"
+            settings:controller="com.android.settings.notification.ChargingCompleteSoundPreferenceController"/>
+
         <!-- Docking sounds -->
         <SwitchPreferenceCompat
             android:key="dock_sounds_enabled"

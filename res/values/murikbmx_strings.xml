@@ -120,4 +120,10 @@
     <string name="panic_fingerprint_not_saved">No new fingerprint was added</string>
     <string name="panic_fingerprint_limit">You\'ve added the maximum number of fingerprints (%d). Remove one in Fingerprint settings first.</string>
     <string name="panic_fingerprint_enroll">Register</string>
+
+    <!-- Battery charged sound -->
+    <string name="charging_complete_sound_title">Battery charged</string>
+    <string name="charging_complete_sound_when_limit">at %1$d%% (charging limit) and 100%%</string>
+    <string name="charging_complete_sound_when_full">at 100%%</string>
+    <string name="charging_complete_sound_silent">Silent</string>
 </resources>
