@@ -19,6 +19,11 @@
             android:summary="@string/status_bar_settings_summary"
             android:fragment="com.android.settings.custom.statusbar.StatusBarSettings" />
 
+        <Preference
+            android:key="button_settings"
+            android:title="@string/button_pref_title"
+            android:summary="@string/button_settings_summary"
+            android:fragment="com.android.settings.custom.input.ButtonSettings" />
 
     </PreferenceCategory>
 </PreferenceScreen>
