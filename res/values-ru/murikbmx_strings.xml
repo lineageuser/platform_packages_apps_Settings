@@ -7,4 +7,10 @@
 
     <!-- Radio info -->
     <string name="radio_info_title">Информация о радиомодуле</string>
+
+    <!-- Back gesture -->
+    <string name="back_gesture_inset_scale_left_title">Левый жест назад</string>
+    <string name="back_gesture_inset_scale_left_summary">Отключить жест «Назад» с левой стороны экрана</string>
+    <string name="back_gesture_inset_scale_right_title">Правый жест назад</string>
+    <string name="back_gesture_inset_scale_right_summary">Отключить жест «Назад» с правой стороны экрана</string>
 </resources>
