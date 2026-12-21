@@ -81,4 +81,8 @@
     <!-- Wake on plug -->
     <string name="wake_when_plugged_or_unplugged_title">Включение при зарядке</string>
     <string name="wake_when_plugged_or_unplugged_summary">Включать экран при подключении или отключении источника питания</string>
+
+    <!-- Pure black dark theme -->
+    <string name="berry_black_theme_title">Чисто чёрная тема</string>
+    <string name="berry_black_theme_summary">Чисто чёрный фон в тёмной теме</string>
 </resources>
