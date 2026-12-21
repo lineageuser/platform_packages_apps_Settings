@@ -132,6 +132,17 @@
         <item name="android:windowSoftInputMode">adjustResize</item>
     </style>
 
+    <!-- Invisible host activity for the panic fingerprint dialogs -->
+    <style name="Theme.PanicFingerprint" parent="@style/Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="alertDialogTheme">@style/Theme.AlertDialog</item>
+    </style>
+
     <style name="Theme.AlertDialog" parent="@style/Theme.AppCompat.DayNight.Dialog.Alert">
         <item name="android:windowSoftInputMode">adjustResize</item>
         <item name="android:clipToPadding">true</item>
