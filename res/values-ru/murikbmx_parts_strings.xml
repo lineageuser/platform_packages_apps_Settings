@@ -148,4 +148,12 @@
     <string name="power_menu_emergency_title">Экстренная ситуация</string>
     <string name="power_menu_devicecontrols_title">Управление устройством</string>
     <string name="power_menu_emergency_affordance_enabled">Возможности для экстренных ситуаций включены</string>
+    <string name="display_rotation_title">Параметры вращения</string>
+    <string name="display_lockscreen_rotation_title">Автоповорот экрана блокировки</string>
+    <string name="display_rotation_category_title">Режимы вращения</string>
+    <string name="display_rotation_0_title">0 градусов</string>
+    <string name="display_rotation_90_title">90 градусов</string>
+    <string name="display_rotation_180_title">180 градусов</string>
+    <string name="display_rotation_270_title">270 градусов</string>
+    <string name="display_rotation_summary">Поворот экрана блокировки и углы поворота</string>
 </resources>

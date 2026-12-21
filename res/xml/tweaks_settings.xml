@@ -25,5 +25,11 @@
             android:summary="@string/button_settings_summary"
             android:fragment="com.android.settings.custom.input.ButtonSettings" />
 
+        <Preference
+            android:key="display_rotation"
+            android:title="@string/display_rotation_title"
+            android:summary="@string/display_rotation_summary"
+            android:fragment="com.android.settings.custom.display.DisplayRotation" />
+
     </PreferenceCategory>
 </PreferenceScreen>

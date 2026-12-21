@@ -150,4 +150,12 @@
     <string name="power_menu_emergency_title">Emergency</string>
     <string name="power_menu_devicecontrols_title">Device controls</string>
     <string name="power_menu_emergency_affordance_enabled">Emergency affordance is enabled</string>
+    <string name="display_rotation_title">Rotation settings</string>
+    <string name="display_lockscreen_rotation_title">Rotate lock screen</string>
+    <string name="display_rotation_category_title">Rotation modes</string>
+    <string name="display_rotation_0_title">0 degrees</string>
+    <string name="display_rotation_90_title">90 degrees</string>
+    <string name="display_rotation_180_title">180 degrees</string>
+    <string name="display_rotation_270_title">270 degrees</string>
+    <string name="display_rotation_summary">Lock screen rotation and rotation angles</string>
 </resources>
