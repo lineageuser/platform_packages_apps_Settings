@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Private DNS presets that block ads and trackers -->
+    <string name="private_dns_mode_adguard" translatable="false">AdGuard DNS</string>
+    <string name="private_dns_hostname_adguard" translatable="false">dns.adguard-dns.com</string>
+    <string name="private_dns_mode_mullvad_adblock" translatable="false">Mullvad DNS (Adblock)</string>
+    <string name="private_dns_hostname_mullvad_adblock" translatable="false">adblock.dns.mullvad.net</string>
+</resources>

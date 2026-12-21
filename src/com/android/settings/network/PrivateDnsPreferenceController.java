@@ -134,10 +134,21 @@ public class PrivateDnsPreferenceController extends BasePreferenceController
                         : res.getString(
                                 com.android.settingslib.R.string.private_dns_mode_opportunistic);
             case PRIVATE_DNS_MODE_PROVIDER_HOSTNAME:
-                return dnsesResolved
-                        ? ConnectivitySettingsManager.getPrivateDnsHostname(mContext)
-                        : res.getString(
-                                com.android.settingslib.R.string.private_dns_mode_provider_failure);
+                if (!dnsesResolved) {
+                    return res.getString(
+                            com.android.settingslib.R.string.private_dns_mode_provider_failure);
+                }
+                final String privateDnsHostname =
+                        ConnectivitySettingsManager.getPrivateDnsHostname(mContext);
+                if (res.getString(R.string.private_dns_hostname_adguard)
+                        .equals(privateDnsHostname)) {
+                    return res.getString(R.string.private_dns_mode_adguard);
+                }
+                if (res.getString(R.string.private_dns_hostname_mullvad_adblock)
+                        .equals(privateDnsHostname)) {
+                    return res.getString(R.string.private_dns_mode_mullvad_adblock);
+                }
+                return privateDnsHostname;
         }
         return "";
     }
