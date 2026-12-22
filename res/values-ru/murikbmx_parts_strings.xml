@@ -156,4 +156,7 @@
     <string name="display_rotation_180_title">180 градусов</string>
     <string name="display_rotation_270_title">270 градусов</string>
     <string name="display_rotation_summary">Поворот экрана блокировки и углы поворота</string>
+    <string name="power_menu_advanced_category_title">Дополнительно</string>
+    <string name="power_menu_advanced_restart_title">Варианты перезапуска</string>
+    <string name="power_menu_advanced_restart_summary">Когда устройство разблокировано, в меню кнопки питания доступны опции перезагрузки в Recovery и загрузчик</string>
 </resources>

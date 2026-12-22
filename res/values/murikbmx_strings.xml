@@ -52,7 +52,7 @@
     <string name="tweaks_interface_category_title">Interface</string>
     <string name="tweaks_status_bar_summary">Clock, battery, network traffic, quick settings</string>
     <string name="button_settings_summary">Power and volume buttons, navigation gestures</string>
-    <string name="power_menu_summary">Choose the items shown in the power menu</string>
+    <string name="power_menu_summary">Items and advanced restart</string>
 
     <!-- Status bar: network type over the signal icon -->
     <string name="status_bar_mobile_type_overlay_title">Small network type icon</string>

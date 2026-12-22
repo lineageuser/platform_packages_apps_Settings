@@ -45,4 +45,16 @@
             android:persistent="false"
             android:enabled="false" />
     </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="advanced"
+        android:title="@string/power_menu_advanced_category_title">
+
+        <!-- LineageSettings.Secure.ADVANCED_REBOOT, read by the SystemUI power menu -->
+        <com.android.settings.custom.preference.SecureSettingSwitchPreference
+            android:key="advanced_reboot"
+            android:title="@string/power_menu_advanced_restart_title"
+            android:summary="@string/power_menu_advanced_restart_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
 </PreferenceScreen>

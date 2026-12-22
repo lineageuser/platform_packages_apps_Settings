@@ -158,4 +158,7 @@
     <string name="display_rotation_180_title">180 degrees</string>
     <string name="display_rotation_270_title">270 degrees</string>
     <string name="display_rotation_summary">Lock screen rotation and rotation angles</string>
+    <string name="power_menu_advanced_category_title">Advanced</string>
+    <string name="power_menu_advanced_restart_title">Advanced restart</string>
+    <string name="power_menu_advanced_restart_summary">When unlocked, include options in the power menu for restarting into recovery or bootloader</string>
 </resources>

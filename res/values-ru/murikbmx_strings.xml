@@ -52,7 +52,7 @@
     <string name="tweaks_interface_category_title">Интерфейс</string>
     <string name="tweaks_status_bar_summary">Часы, батарея, скорость сети, быстрые настройки</string>
     <string name="button_settings_summary">Кнопки питания и громкости, жесты навигации</string>
-    <string name="power_menu_summary">Пункты, которые показываются в меню питания</string>
+    <string name="power_menu_summary">Пункты и расширенная перезагрузка</string>
 
     <!-- Status bar: network type over the signal icon -->
     <string name="status_bar_mobile_type_overlay_title">Маленький значок типа сети</string>
