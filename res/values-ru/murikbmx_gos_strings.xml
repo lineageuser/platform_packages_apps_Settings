@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Russian translations of strings that have none upstream -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="wifi_privacy_entries_ext">
+        <item>Случайный MAC-адрес для каждого подключения (по умолчанию)</item>
+        <item>Случайный MAC-адрес для каждой сети</item>
+        <item>MAC-адрес устройства</item>
+    </string-array>
+    <string-array name="ingress_rate_limit_entries">
+        <item>@string/ingress_rate_limit_no_limit_entry</item>
+        <item>128 Кбит/с</item>
+        <item>256 Кбит/с</item>
+        <item>1 Мбит/с</item>
+        <item>5 Мбит/с</item>
+        <item>15 Мбит/с</item>
+    </string-array>
+    <string-array name="battery_ring_color_entries">
+        <item>Цвета обоев</item>
+        <item>По уровню заряда</item>
+        <item>Белый</item>
+        <item>Зеленый</item>
+        <item>Синий</item>
+        <item>Розовый</item>
+        <item>Оранжевый</item>
+    </string-array>
+    <string name="notification_sound_enabled_title">Включить звуки уведомлений</string>
+    <string name="bootloader_version">Версия загрузчика</string>
+    <string name="manage_storage_text">Управление хранилищем</string>
+    <string name="testing_sim_toolkit">SIM-меню</string>
+    <string name="platform_compat_target_sdk_title">Включено для targetSdkVersion &gt;= <xliff:g id="number" example="29">%d</xliff:g></string>
+    <string name="preferred_network_mode_lte_only_summary">Предпочтительный режим: только LTE</string>
+    <string name="network_lte_only">Только LTE</string>
+    <string name="network_5g_only">Только 5G</string>
+    <string name="network_5g_or_lte_only">Только 5G или LTE</string>
+    <string name="network_5g_or_4g_only">Только 5G или 4G</string>
+    <string name="network_4G_only">Только 4G</string>
+    <string name="exploit_protection_category_title">Защита от эксплойтов</string>
+    <string name="aep_allowed">Разрешено</string>
+    <string name="aep_blocked">Заблокировано</string>
+    <string name="aep_default">По умолчанию (%1$s)</string>
+    <string name="aep_disabled">Отключено</string>
+    <string name="aep_enabled">Включено</string>
+    <string name="aep_restricted">Ограничено</string>
+    <string name="aep_confirm_disable_title">Внимание!</string>
+    <string name="aep_confirm_disable_warning_msg">Этот параметр ослабит защиту от эксплойтов для выбранного приложения.</string>
+    <string name="aep_confirm_disable_proceed_btn">Продолжить</string>
+    <string name="aep_dvr_default_security_setting">Значение по умолчанию можно изменить в разделе «%1$s»</string>
+    <string name="aep_dvr_compat_config_hardening_opt_in">Известно, что выбранное приложение совместимо с этим параметром</string>
+    <string name="aep_dvr_compat_config_hardening_opt_out">"%1$s по умолчанию, поскольку известно, что это необходимо приложению.
+Это поведение можно отключить в разделе «%2$s»."</string>
+    <string name="aep_dvr_app_is_client_of_gmscore">%1$s по умолчанию, поскольку приложение зависит от сервисов Google Play</string>
+    <string name="aep_default_main_switch_block_for_3p_apps">Блокировать для сторонних приложений по умолчанию</string>
+    <string name="aep_default_main_switch_restrict_for_3p_apps">Ограничивать для сторонних приложений по умолчанию</string>
+    <string name="aep_default_main_switch_disable_for_3p_apps">Отключать для сторонних приложений по умолчанию</string>
+    <string name="aep_default_summary_restricted">Ограничено по умолчанию</string>
+    <string name="aep_default_summary_restricted_except_for_gmscore_clients">Ограничено по умолчанию, кроме приложений, зависящих от сервисов Google Play</string>
+    <string name="aep_default_summary_disabled">Отключено по умолчанию</string>
+    <string name="aep_default_summary_blocked">Заблокировано по умолчанию</string>
+    <string name="aep_default_summary_allowed_for_3p_apps">Разрешено для сторонних приложений по умолчанию</string>
+    <string name="aep_default_summary_enabled_for_3p_apps">Включено для сторонних приложений по умолчанию</string>
+    <string name="aep_ir_exploit_protection_compat_mode">Включено: %1$s</string>
+    <string name="aep_compat_mode_title">Режим совместимости защиты от эксплойтов</string>
+    <string name="aep_compat_mode_summary">Повышает совместимость, отключая для этого приложения некоторые средства защиты GrapheneOS от эксплойтов</string>
+    <string name="aep_hmalloc">Усиленный распределитель памяти</string>
+    <string name="aep_hmalloc_footer">Усиленный распределитель памяти (hardened_malloc) обеспечивает серьезную защиту от наиболее распространенных классов уязвимостей (повреждение динамической памяти), а также сокращает время хранения конфиденциальных данных в памяти.</string>
+    <string name="aep_hmalloc_ir_no_native_code">В этом приложении нет нативного кода</string>
+    <string name="aep_hmalloc_ir_32_bit_native_code">Это 32-разрядное приложение, а hardened_malloc работает только с 64-разрядными</string>
+    <string name="aep_hmalloc_ir_preinstalled_app">Отключать hardened_malloc для предустановленных приложений нельзя</string>
+    <string name="aep_hmalloc_ir_debuggable_app">Это отлаживаемое приложение, отключить hardened_malloc нельзя</string>
+    <string name="aep_ext_va_space">Расширенное виртуальное адресное пространство</string>
+    <string name="aep_ext_va_space_footer">Расширяет виртуальное адресное пространство с 39 до 48 бит, что значительно улучшает рандомизацию его размещения.</string>
+    <string name="aep_ext_va_space_ir_32_bit_native_code">Несовместимо с 32-разрядными приложениями</string>
+    <string name="aep_ext_va_space_ir_hardened_malloc">Требуется для hardened_malloc</string>
+    <string name="aep_ext_va_space_ir_zygote_spawning">Требуется для отключения безопасного запуска приложений без включения hardened_malloc</string>
+    <string name="aep_native_debug_title">Отладка нативного кода</string>
+    <string name="aep_native_debug_notif_toggle_title">Уведомлять о заблокированных попытках доступа</string>
+    <string name="aep_native_debug_footer">Отладка нативного кода (ptrace) немного ослабляет изоляцию приложений. Некоторые приложения (в первую очередь банковские) используют ее, чтобы обнаруживать вмешательство в свою работу.</string>
+    <string name="aep_native_debug_dvr_is_system_app">Для предустановленных приложений отладка нативного кода всегда заблокирована</string>
+    <string name="aep_memtag">Тегирование памяти</string>
+    <string name="aep_memtag_notif_toggle_time">Уведомлять об обнаруженных ошибках</string>
+    <string name="aep_memtag_footer">Тегирование памяти обеспечивает надежную защиту от эксплуатации ошибок динамической памяти (например, использования памяти после освобождения или переполнения буфера).</string>
+    <string name="aep_memtag_dvr_is_system_app">Для предустановленных приложений тегирование памяти всегда включено</string>
+    <string name="aep_memtag_dvr_no_native_code">Для приложений без нативного кода тегирование памяти всегда включено</string>
+    <string name="aep_memtag_dvr_manifest_opt_in">Это приложение само включило тегирование памяти</string>
+    <string name="aep_default_memtag_main_switch_title">Включить по умолчанию</string>
+    <string name="aep_default_memtag_main_switch_summary">Этот параметр не действует для приложений, о которых известно, что они совместимы с тегированием памяти</string>
+    <string name="aep_default_memtag_footer">"Тегирование памяти обеспечивает надежную защиту от эксплуатации ошибок динамической памяти (например, использования памяти после освобождения или переполнения буфера).
+
+Для предустановленных приложений и сторонних приложений, о совместимости которых известно (например, без нативного кода), тегирование памяти всегда включено независимо от этого параметра."</string>
+    <string name="aep_default_memtag_summary_on">Включено по умолчанию</string>
+    <string name="aep_default_memtag_summary_off">Отключено по умолчанию, кроме приложений, о которых известно, что они совместимы с тегированием памяти</string>
+    <string name="dcl_notif_toggle_title">Уведомлять о заблокированных попытках DCL</string>
+    <string name="aep_default_dcl_footer_ending">Этот параметр не действует для предустановленных приложений: выполнение DCL для них всегда ограничено.</string>
+    <string name="aep_memory_dcl">Динамическая загрузка кода из памяти</string>
+    <string name="aep_memory_dcl_short">DCL из памяти</string>
+    <string name="aep_memory_dcl_dvr_is_system_app">Для этого предустановленного приложения DCL из памяти всегда ограничена</string>
+    <string name="aep_memory_dcl_footer">"Динамическую загрузку кода (DCL) из памяти обычно выполняют приложения, которые используют JIT-компиляцию для запуска кода не из своих APK-файлов.
+DCL делает приложение более уязвимым для эксплойтов, поскольку динамически загружаемый код можно изменить или подменить."</string>
+    <string name="aep_storage_dcl">Динамическая загрузка кода из хранилища</string>
+    <string name="aep_storage_dcl_short">DCL из хранилища</string>
+    <string name="aep_storage_dcl_dvr_is_system_app">Для этого предустановленного приложения DCL из хранилища всегда ограничена</string>
+    <string name="aep_storage_dcl_footer">"Динамическая загрузка кода (DCL) из хранилища – это возможность приложения запускать сторонний код из файлов, которые не являются его APK-файлами.
+DCL делает приложение более уязвимым для эксплойтов, поскольку динамически загружаемый код можно изменить или подменить.
+
+Большинству приложений, зависящих от сервисов Google Play, необходимо разрешить DCL из хранилища."</string>
+    <string name="aep_webview_jit">JIT в WebView</string>
+    <string name="aep_webview_jit_footer">"WebView – это компонент ОС, который показывает веб-контент внутри приложений.
+JIT-компиляция кода значительно повышает производительность WebView, но делает приложение более уязвимым для эксплойтов.
+
+Этот параметр не действует для предустановленных приложений: для подавляющего большинства из них JIT в WebView всегда отключена."</string>
+    <string name="aep_exec_spawning">Безопасный запуск приложений</string>
+    <string name="aep_exec_spawning_footer">Запускать приложение более безопасным способом, чем в Android. При этом увеличивается расход памяти, а запуск занимает немного больше времени.</string>
+    <string name="aep_default_exec_spawning_main_switch_title">Включить по умолчанию</string>
+    <string name="aep_default_exec_spawning_footer">Запускать приложения более безопасным способом, чем в Android. Запуск занимает немного больше времени, а процессы приложений расходуют больше памяти.</string>
+    <string name="aep_default_exec_spawning_summary_on">Включено по умолчанию</string>
+    <string name="hardware_sku">Артикул оборудования</string>
+    <string name="auto_off_never">Никогда</string>
+    <string name="bool_setting_enable">Включить</string>
+    <string name="bool_setting_enabled">Включено</string>
+    <string name="bool_setting_disabled">Отключено</string>
+    <string name="exploit_protection_settings">Защита от эксплойтов</string>
+    <string name="app_exploit_protection_category">Защита приложений от эксплойтов</string>
+    <string name="scramble_pin_title">Перемешивать цифры при вводе PIN-кода</string>
+    <string name="sandboxed_google_play">Google Play в песочнице</string>
+    <string name="sandboxed_google_play_work_profile">Google Play в песочнице (рабочий профиль)</string>
+    <string name="private_space_hide_discoverability_warning">Даже если частное пространство скрыто, о его наличии можно узнать. Другие части системы могут показать, что оно есть.</string>
+    <string name="user_settings_send_censored_notifications_to_current">Отправлять уведомления текущему пользователю</string>
+    <string name="user_settings_send_censored_notifications_to_current_summary">Если вы активны в фоновом режиме, ваши уведомления с заблокированного экрана будут пересылаться текущему пользователю. Будут показаны только имя пользователя, название приложения и время получения.</string>
+    <string name="auto_grant_OTHER_SENSORS_permission_title">По умолчанию предоставлять приложениям разрешение «Датчики»</string>
+    <string name="auto_grant_OTHER_SENSORS_permission_summary_on">«Датчики» – нестандартное разрешение. Если его не предоставить, приложения могут работать неправильно.</string>
+    <string name="auto_grant_OTHER_SENSORS_permission_summary_off">Когда приложение попытается получить доступ к датчикам, появится запрос разрешения. Некоторые приложения может потребоваться перезапустить вручную после предоставления разрешения «Датчики».</string>
+    <string name="keyguard_camera_title">Доступ к камере, когда устройство заблокировано</string>
+    <string name="auto_reboot_title">Автоматическая перезагрузка</string>
+    <string name="auto_reboot_footer">Автоматически перезагружать устройство, если его не разблокировали в течение выбранного времени.</string>
+    <string name="screenshot_timestamp_exif_title">Сохранять время создания скриншота в EXIF</string>
+    <string name="screenshot_timestamp_exif_summary">Добавлять время создания в метаданные EXIF скриншотов</string>
+    <string name="pref_gnss_supl_title">Secure User Plane Location (SUPL)</string>
+    <string name="pref_gnss_supl_footer">A-GNSS (спутниковая геолокация со вспомогательными данными) на основе ближайших вышек сотовой связи.</string>
+    <string name="supl_enabled_grapheneos_proxy">Прокси-сервер GrapheneOS</string>
+    <string name="supl_enabled_standard_server">Стандартный сервер</string>
+    <string name="supl_disabled">Отключено</string>
+    <string name="supl_disabled_summary">Определение местоположения станет значительно медленнее, особенно если PSDS тоже отключено</string>
+    <string name="g_euicc_lpa_title">Поддержка eSIM</string>
+    <string name="g_euicc_lpa_enable_dialog_msg">Чтобы включить этот параметр, нужно перезагрузить устройство.</string>
+    <string name="g_euicc_lpa_disable_dialog_title">Внимание!</string>
+    <string name="g_euicc_lpa_disable_dialog_msg">"Если отключить поддержку eSIM, перестанут работать следующие функции:
+
+• добавление новых eSIM;
+• включение и отключение имеющихся eSIM;
+• удаление eSIM, в том числе с заблокированного экрана (например, если eSIM заблокирована, а PIN-код забыт);
+• удаление eSIM при сбросе настроек.
+
+Устройство будет автоматически перезагружено."</string>
+    <string name="g_euicc_lpa_restart_button">Перезагрузить</string>
+    <string name="g_euicc_lpa_proceed_button">Продолжить</string>
+    <string name="sim_action_esim_support_disabled_title">Не удается отключить eSIM</string>
+    <string name="sim_action_esim_support_disabled_text">Поддержка eSIM отключена. Чтобы отключить eSIM, включите поддержку eSIM.</string>
+    <string name="remote_provisioning_title">Получение ключей аттестации</string>
+    <string name="remote_provisioning_enabled_grapheneos_proxy">Прокси-сервер GrapheneOS</string>
+    <string name="remote_provisioning_enabled_google_server">Сервер Google</string>
+    <string name="remote_provisioning_disabled">Отключено</string>
+    <string name="Google_apps_special_accelerator_access_title">Специальный доступ приложений Google к аппаратным ускорителям</string>
+    <string name="Google_apps_special_accelerator_access_summary_granted">Доступ предоставлен</string>
+    <string name="Google_apps_special_accelerator_access_summary_not_granted">Доступ не предоставлен</string>
+    <string name="Google_apps_special_accelerator_access_main_switch">Предоставить приложениям Google специальный доступ к аппаратным ускорителям</string>
+    <string name="Google_apps_special_accelerator_access_footer">"Некоторые приложения Google рассчитаны на специальный доступ к аппаратным ускорителям с более широкими возможностями, чем у обычных приложений.
+
+Примеры таких приложений:
+• Pixel Camera
+• Google Фото
+• Google Recorder
+
+Этот параметр действует для всех пользователей устройства."</string>
+    <string name="pref_gnss_psds_title">Данные прогноза спутников (PSDS)</string>
+    <string name="gnss_psds_footer">"Если PSDS включено, устройство будет периодически скачивать статические файлы PSDS, чтобы быстрее и точнее определять местоположение.
+Запросы и данные на сервер не отправляются. Файлы содержат сведения об орбитах и состоянии спутников, данные о среде Земли и поправки времени."</string>
+    <string name="psds_enabled_grapheneos_server">Сервер GrapheneOS</string>
+    <string name="psds_enabled_standard_server">Стандартный сервер</string>
+    <string name="psds_disabled">Отключено</string>
+    <string name="psds_disabled_summary">Определение местоположения станет значительно медленнее, особенно если SUPL тоже отключено</string>
+    <string name="contact_scopes">Области контактов</string>
+    <string name="storage_scopes">Области хранилища</string>
+    <string name="conn_checks_grapheneos_server">Сервер GrapheneOS</string>
+    <string name="conn_checks_google_server">Стандартный сервер (Google)</string>
+    <string name="conn_checks_disabled">Отключено</string>
+    <string name="conn_checks_title">Проверка подключения к интернету</string>
+    <string name="conn_checks_footer">"Проверка подключения – это специальный пустой запрос к серверу, который позволяет узнать, есть ли в текущей сети доступ к интернету.
+Выполняются проверки по HTTP, HTTPS, DNS, DNS-over-TLS и DNS-over-HTTPS."</string>
+    <string name="wifi_auto_off_title">Автоматически отключать Wi-Fi</string>
+    <string name="wifi_auto_off_footer">Если нет подключения к сети Wi-Fi, модуль Wi-Fi отключится через выбранное время.</string>
+    <string name="bluetooth_auto_off_title">Автоматически отключать Bluetooth</string>
+    <string name="bluetooth_auto_off_footer">Если нет подключенных устройств, Bluetooth отключится через выбранное время.</string>
+    <string name="nfc_auto_off_title">Автоматически отключать NFC</string>
+    <string name="nfc_auto_off_footer">Если нет подключенных меток или считывателей, NFC отключится через выбранное время.</string>
+    <string name="widevine_provisioning_title">Получение сертификата Widevine</string>
+    <string name="widevine_provisioning_enabled_grapheneos_proxy">Прокси-сервер GrapheneOS</string>
+    <string name="widevine_provisioning_enabled_google_server">Сервер Google</string>
+    <string name="widevine_provisioning_footer">Полученный сертификат будет использоваться для доступа к контенту с защитой DRM.</string>
+    <string name="user_app_install">Установка и обновление приложений</string>
+    <string name="user_app_install_enabled">Включено</string>
+    <string name="user_app_install_enabled_first_party_sources">Включено только для магазина приложений системы</string>
+    <string name="user_app_install_disabled">Отключено</string>
+    <string name="user_app_install_enabled_desc">Разрешить установку и обновление приложений</string>
+    <string name="user_app_install_enabled_first_party_sources_desc">Разрешить установку и обновление приложений только из магазина приложений системы</string>
+    <string name="user_app_install_disabled_desc">Запретить установку и обновление приложений</string>
+    <string name="user_run_in_background">Разрешить работу в фоновом режиме</string>
+    <string name="allow_automatic_per_app_epcm_title">Автоматический режим совместимости защиты от эксплойтов</string>
+    <string name="allow_automatic_per_app_epcm_summary">Разрешить автоматически отключать защиту от эксплойтов для приложений, о которых известно, что им это необходимо</string>
+    <string name="app_exploit_protection_default_value_warning">Внимание! Если включить этот параметр, некоторые приложения могут перестать работать.</string>
+    <string name="allow_access_to_obb_directory_title">Разрешить доступ к папке Android/obb</string>
+    <string name="allow_access_to_obb_directory_summary">Требуется для установки некоторых крупных приложений (в основном игр), использующих файлы расширения OBB</string>
+    <string name="battery_share_description">Заряжайте другие устройства, прикладывая их к задней панели телефона</string>
+    <string name="battery_share">Передача заряда батареи</string>
+    <string name="show_system_process_crash_notifs_title">Уведомлять о сбоях системных процессов</string>
+    <string name="show_system_process_crash_notifs_summary">Такие сбои могут указывать на попытки эксплуатации уязвимостей</string>
+    <string name="view_logs">Просмотр журналов</string>
+    <string name="usbc_port_title">Порт USB-C</string>
+    <string name="usbc_port_off_title">Отключен</string>
+    <string name="usbc_port_off_summary">Отключает порт USB-C. Не влияет на отдельный режим зарядки, который включается, если выключить устройство и подключить его к зарядному устройству.</string>
+    <string name="usbc_port_charging_only_title">Только зарядка</string>
+    <string name="usbc_port_charging_only_summary">Отключает все функции порта USB-C, кроме зарядки.</string>
+    <string name="usbc_port_charging_only_when_locked_title">Только зарядка, когда устройство заблокировано</string>
+    <string name="usbc_port_charging_only_when_locked_summary">Включает режим «Только зарядка», когда устройство блокируется, и отключает его, когда устройство разблокируется. Если в момент блокировки к порту уже что-то подключено, режим включится только после отключения от порта.</string>
+    <string name="usbc_port_charging_only_when_locked_afu_title">Только зарядка, когда устройство заблокировано, кроме периода до первой разблокировки</string>
+    <string name="usbc_port_charging_only_when_locked_afu_summary">Работает так же, как режим «%1$s», но дополнительно делает исключение для подключений до первой разблокировки.</string>
+    <string name="usbc_port_on_title">Включен</string>
+    <string name="usbc_port_on_summary">Не добавляет никаких ограничений.</string>
+    <string name="duress_pwd_pref_title">Пароль под принуждением</string>
+    <string name="duress_pwd_description">"Пароль под принуждением можно ввести вместо пароля пользователя везде, где он запрашивается, например на заблокированном экране любого пользователя или в запросе пароля любого пользователя либо рабочего профиля.
+
+После ввода пароля под принуждением содержимое хранилища сразу станет навсегда недоступным, все eSIM будут удалены, а затем устройство выключится. GrapheneOS останется установленной.
+
+PIN-код под принуждением работает так же, как пароль под принуждением."</string>
+    <string name="duress_pwd_enter_pin">Введите PIN-код под принуждением</string>
+    <string name="duress_pwd_confirm_pin">Подтвердите PIN-код под принуждением</string>
+    <string name="duress_pwd_enter_password">Введите пароль под принуждением</string>
+    <string name="duress_pwd_confirm_password">Подтвердите пароль под принуждением</string>
+    <string name="duress_pwd_action_add">Добавить PIN-код и пароль под принуждением</string>
+    <string name="duress_pwd_add_button">Добавить</string>
+    <string name="duress_pwd_toast_added">PIN-код и пароль под принуждением добавлены</string>
+    <string name="duress_pwd_toast_updated">PIN-код и пароль под принуждением изменены</string>
+    <string name="duress_pwd_update_button">Изменить</string>
+    <string name="duress_pwd_cancel_button">Отмена</string>
+    <string name="duress_pwd_proceed_button">Продолжить</string>
+    <string name="duress_pwd_delete_button">Удалить</string>
+    <string name="duress_pwd_action_update">Изменить PIN-код и пароль под принуждением</string>
+    <string name="duress_pwd_action_delete">Удалить PIN-код и пароль под принуждением</string>
+    <string name="duress_pwd_action_delete_confirmation">Удалить PIN-код и пароль под принуждением?</string>
+    <string name="duress_pwd_save_warning_title">ВНИМАНИЕ!</string>
+    <string name="duress_pwd_save_warning_text">Если вместо PIN-кода или пароля пользователя ввести PIN-код или пароль под принуждением, <b>содержимое хранилища сразу станет навсегда недоступным</b>, а все eSIM будут удалены.</string>
+    <string name="duress_pwd_save_error">PIN-код и пароль под принуждением не сохранены.\n\nПодробности:\n%1$s</string>
+    <string name="duress_pwd_delete_error">PIN-код и пароль под принуждением не удалены.\n\nПодробности:\n%1$s</string>
+    <string name="duress_pwd_error_dialog_dismiss">Закрыть</string>
+    <string name="biometric_second_factor_pin_title">PIN-код второго фактора</string>
+    <string name="biometric_second_factor_pin_description">"Если задан PIN-код второго фактора, то при разблокировке по отпечатку пальца потребуется ввести и этот PIN-код в течение нескольких секунд после распознавания отпечатка.
+
+После слишком большого числа неудачных попыток потребуется разблокировать экран основным способом."</string>
+    <string name="biometric_second_factor_pin_set_title">Задать PIN-код</string>
+    <string name="biometric_second_factor_pin_change_title">Изменить PIN-код</string>
+    <string name="biometric_second_factor_pin_delete_title">Удалить PIN-код</string>
+    <string name="biometric_second_factor_pin_delete_dialog_title">Удалить PIN-код второго фактора?</string>
+    <string name="biometric_second_factor_pin_delete_dialog_message">Если вы используете разблокировку по отпечатку пальца, рекомендуем всегда задавать PIN-код второго фактора. Без него устройство менее защищено.</string>
+    <string name="biometric_second_factor_pin_setup_title">Задайте PIN-код второго фактора</string>
+    <string name="biometric_second_factor_pin_enter">Введите PIN-код второго фактора</string>
+    <string name="biometric_second_factor_pin_confirm">Подтвердите PIN-код второго фактора</string>
+    <string name="biometric_second_factor_pin_change_failed">Не удалось изменить PIN-код второго фактора</string>
+    <string name="app_play_integrity_api">Play Integrity API</string>
+    <string name="app_play_integrity_top_intro">Play Integrity API позволяет сервисам проверять свойства устройства через свое приложение. Большинство сервисов проверяют уровень целостности device или strong, для которого нужна неизмененная заводская ОС на устройстве с лицензией на Google Mobile Services. Не каждое приложение, использующее этот API, запрещает работу в GrapheneOS. GrapheneOS проходит проверку базового уровня целостности (basic), а прочие проверки лицензии, Play Защиты и т. д. работают нормально. Рекомендуем оставлять отзывы о приложениях, которые с помощью этого API запрещают GrapheneOS, с просьбой прекратить блокировку гораздо более безопасной ОС. С GrapheneOS приложения могут проверять оборудование, ОС и само приложение через стандартный API аппаратной аттестации Android.</string>
+    <string name="app_play_integrity_contact_app_developer">Связаться с разработчиком приложения</string>
+    <string name="app_play_integrity_show_usage_notifications">Уведомлять об использовании</string>
+    <string name="app_play_integrity_block_usage_attempts">Блокировать попытки использования</string>
+    <string name="app_play_integrity_block_usage_attempts_summary_on">Попытки использовать Play Integrity API будут завершаться ошибкой «API недоступен»</string>
+    <string name="app_play_integrity_api_blocked">Заблокировано</string>
+    <string name="app_play_integrity_api_not_blocked">Не заблокировано</string>
+    <string name="app_play_integrity_see_all_apps">Показать приложения, использовавшие Play Integrity API</string>
+    <string name="network_location_title">Определение местоположения по сети</string>
+    <string name="network_location_footer">"Определение местоположения по сети – это способ узнать, где находится устройство, по сигналам поблизости, например от сетей Wi-Fi, устройств Bluetooth и вышек сотовой связи. Устройство ищет эти сигналы и отправляет их идентификаторы на сервер, а сервер возвращает данные, по которым устройство оценивает свое местоположение. Сейчас используются сети Wi-Fi и вышки сотовой связи.
+
+Этот способ особенно полезен, когда GNSS недоступна или работает ненадежно, например в помещении или там, где плохо принимается спутниковый сигнал. Он позволяет быстрее узнать местоположение, пока сигнал GNSS еще не получен или слишком слаб."</string>
+    <string name="network_location_enabled_grapheneos_apple_proxy">Прокси-сервер GrapheneOS для Apple</string>
+    <string name="network_location_enabled_apple">Сервер Apple</string>
+    <string name="network_location_enabled_apple_china">Сервер Apple в Китае (необходим для данных по Китаю)</string>
+    <string name="network_location_disabled">Отключено</string>
+    <string name="cross_profile_clipboard_access_title">Общий буфер обмена между профилями</string>
+    <string name="cross_profile_clipboard_access_allow_defaults_title">По умолчанию</string>
+    <string name="cross_profile_clipboard_access_allow_defaults_summary">Разрешить обмен данными буфера с родительским пользователем и другими его дочерними профилями в обе стороны согласно системным настройкам по умолчанию.</string>
+    <string name="cross_profile_clipboard_access_allow_import_defaults_title">По умолчанию для импорта</string>
+    <string name="cross_profile_clipboard_access_allow_import_defaults_summary">Разрешить получать данные буфера обмена от родительского пользователя и других его дочерних профилей согласно системным настройкам по умолчанию.</string>
+    <string name="cross_profile_clipboard_access_allow_export_defaults_title">По умолчанию для экспорта</string>
+    <string name="cross_profile_clipboard_access_allow_export_defaults_summary">Разрешить передавать данные буфера обмена родительскому пользователю и другим его дочерним профилям согласно системным настройкам по умолчанию.</string>
+    <string name="cross_profile_clipboard_access_disallow_title">Запрещено</string>
+    <string name="cross_profile_clipboard_access_disallow_summary">Запретить обмен данными буфера с родительским пользователем и другими его дочерними профилями в обе стороны.</string>
+    <string name="cross_profile_clipboard_access_footer">Этот параметр позволяет разрешить или запретить обмен данными буфера с другими профилями того же родительского пользователя, включая его самого. После запрета новое содержимое буфера обмена не будет доступно между профилями одного родительского пользователя, например между частным пространством и родительским пользователем или между частным пространством и рабочим профилем. Содержимое, переданное другим профилям до выбора более строгого варианта, останется доступным, пока буфер обмена не обновится.</string>
+    <string name="ps_disallow_delayed_locking_title">Завершать сеанс сразу при блокировке</string>
+    <string name="ps_disallow_delayed_locking_description">Запретить отложенную блокировку хранилища при остановке или блокировке текущего частного профиля. Блокировка будет работать как завершение сеанса полноценного дополнительного пользователя: чтобы разблокировать хранилище, потребуется строгая аутентификация.</string>
+    <string name="geocoder_title">Геокодер</string>
+    <string name="geocoder_footer">Прямое и обратное геокодирование – это преобразование понятных человеку адресов в географические координаты и наоборот. Прямое геокодирование возвращает координаты заданного адреса, а обратное – один или несколько адресов рядом с заданными координатами. Приложения могут использовать выбранный здесь геокодер, который выполняет такие запросы через сетевой сервис.</string>
+    <string name="geocoder_enabled_grapheneos_server">Сервер GrapheneOS</string>
+    <string name="geocoder_enabled_openstreetmap_server">Сервер OpenStreetMap</string>
+    <string name="geocoder_disabled">Отключено</string>
+    <string name="carrier_settings_override_gos_title">Переопределение настроек оператора</string>
+    <string name="carrier_settings_override_intro_text">Переопределите настройки оператора для этой SIM-карты. Сначала выберите нужные значения, а затем включите переопределение.</string>
+    <string name="carrier_settings_override_footer">Эти локальные изменения могут открыть скрытые параметры IMS для вашей SIM-карты, но их работа зависит от поддержки и настроек оператора. Связь может стать ненадежной. Используйте на свой страх и риск.</string>
+    <string name="carrier_settings_override_intro_text_expand">Развернуть</string>
+    <string name="carrier_settings_override_intro_text_collapse">Свернуть</string>
+    <string name="carrier_settings_override_error_title">Ошибка</string>
+    <string name="carrier_settings_override_error_unable_to_connect_to_config__s">Не удалось подключиться к сервису подписок (%1$s)</string>
+    <string name="carrier_settings_override_no_override_selected_title">Не удается включить переопределение</string>
+    <string name="carrier_settings_override_no_override_selected_message">Ничего не переопределено. Для всех настроек используются значения по умолчанию.</string>
+    <string name="carrier_settings_override_main_switch_title">Включить переопределение</string>
+    <string name="carrier_settings_override_active_title">Переопределение включено</string>
+    <string name="carrier_settings_override_unrecognized_category_title">Неизвестные переопределения</string>
+    <string name="carrier_settings_override_unrecognized_warning_title">Внимание!</string>
+    <string name="carrier_settings_override_unrecognized_warning_summary">Эти настройки оператора переопределены не на этом экране.</string>
+    <string name="carrier_settings_override_active_summary">Чтобы внести изменения, отключите переопределение</string>
+    <string name="carrier_settings_override_apply_button">Применить переопределение настроек оператора</string>
+    <string name="carrier_settings_override_clear_button">Сбросить все переопределения настроек оператора</string>
+    <string name="carrier_settings_default_bool_true">Доступно</string>
+    <string name="carrier_settings_default_bool_false">Недоступно</string>
+    <string name="carrier_settings_default_unknown">Неизвестно</string>
+    <string name="carrier_settings_override_bool_true">Принудительно доступно</string>
+    <string name="carrier_settings_override_bool_false">Принудительно недоступно</string>
+    <string name="carrier_settings_override_default__s">Не переопределять (по умолчанию: %1$s)</string>
+    <string name="carrier_settings_override_volte_availability">Доступность VoLTE / Vo4G</string>
+    <string name="carrier_settings_override_volte_availability_description">Зависит от настроек оператора, доступности и других условий.</string>
+    <string name="carrier_settings_override_vonr_enable">Доступность VoNR / Vo5G</string>
+    <string name="carrier_settings_override_vonr_enable_description">Зависит от настроек оператора, доступности и других условий.</string>
+    <string name="carrier_settings_override_5g_title">Возможности 5G</string>
+    <string name="carrier_settings_override_5g_description">Переопределить доступность 5G NR у оператора для неавтономного (NSA) и автономного (SA) режимов</string>
+    <string name="carrier_settings_override_5g_enabled_all_modes">Принудительно NSA и SA</string>
+    <string name="carrier_settings_override_5g_default_all_modes">NSA и SA</string>
+    <string name="carrier_settings_override_5g_enabled_nsa">Принудительно NSA</string>
+    <string name="carrier_settings_override_5g_enabled_sa">Принудительно SA</string>
+    <string name="carrier_settings_override_5g_disabled">Принудительно отключено</string>
+    <string name="carrier_settings_default_5g_disabled">Отключено</string>
+    <string name="carrier_settings_override_wfc_availability">Доступность звонков по Wi-Fi</string>
+    <string name="carrier_settings_override_wfc_availability_description">Зависит от настроек оператора, доступности и других условий. Для использования должна быть доступна функция VoLTE / Vo4G.</string>
+    <string name="carrier_settings_override_wfc_availability_on_summary">Включая звонки по Wi-Fi в роуминге</string>
+    <string name="carrier_settings_override_wfc_availability_enabled_not_editable">Доступно, но состояние нельзя изменить</string>
+    <string name="carrier_settings_override_wfc_availability_enabled_roaming_not_editable">Доступно, но настройку роуминга нельзя изменить</string>
+    <string name="carrier_settings_override_cross_sim">Доступность звонков через другую SIM-карту (резервных звонков)</string>
+    <string name="carrier_settings_override_cross_sim_description">Только для двух SIM-карт. Если включено, то, когда SIM-карта в роуминге или вне зоны действия сети, а Wi‑Fi недоступен, звонить можно через мобильный интернет другой SIM-карты. Для использования должны быть доступны звонки по Wi-Fi.</string>
+    <string name="exploit_protection_title">Защита от эксплойтов</string>
+    <string name="exploit_protection_summary">Повышение безопасности устройства и приложений</string>
+    <string name="cert_transparency_dl_title">Скачивание данных Certificate Transparency</string>
+    <string name="cert_transparency_dl_grapheneos_server">Сервер GrapheneOS</string>
+    <string name="cert_transparency_dl_standard_server">Стандартный сервер (Google)</string>
+    <string name="cert_transparency_dl_off">Отключено</string>
+    <string name="cert_transparency_dl_footer">"Certificate Transparency (CT) – это интернет-стандарт, повышающий безопасность цифровых сертификатов. Он требует, чтобы центры сертификации (ЦС) вносили все выданные сертификаты в публичный журнал. Это делает процесс выдачи сертификатов более прозрачным и подотчетным.
+
+Благодаря проверяемому учету всех сертификатов злоумышленникам гораздо сложнее их подделать, а ЦС – выдать по ошибке. Это помогает защитить приложения от атак посредника и других угроз безопасности."</string>
+    <string name="app_clipboard_read_title">Доступ к буферу обмена</string>
+    <string name="app_clipboard_read_summary">Управление доступом приложений к буферу обмена и показом сообщений о нем</string>
+    <string name="app_clipboard_read_intro">Выберите, когда приложения могут читать данные из буфера обмена и нужно ли сообщать о предоставлении или блокировке доступа.</string>
+    <string name="app_clipboard_read_messages_category_title">Сообщения</string>
+    <string name="app_clipboard_read_app_access_category_title">Доступ приложений</string>
+    <string name="app_default_clipboard_read_title">Доступ сторонних приложений по умолчанию</string>
+    <string name="app_default_clipboard_read_description">Выберите доступ к буферу обмена, который по умолчанию получают сторонние приложения. Это значение действует для всех пользователей устройства.</string>
+    <string name="app_default_clipboard_read_allowed_summary">Сторонние приложения могут во время использования читать данные, скопированные в других приложениях.</string>
+    <string name="app_default_clipboard_read_blocked_summary">Сторонние приложения могут читать только то, что скопировали сами или что вы в них вставили.</string>
+    <string name="show_clip_access_denial_notification">Сообщать о блокировке доступа к буферу обмена</string>
+    <string name="show_clip_access_denial_notification_summary">Показывать сообщение, когда приложению запрещено прочитать содержимое буфера обмена</string>
+    <string name="app_clipboard_read_apps_title">Управление доступом приложений</string>
+    <string name="app_clipboard_read_apps_summary">Выберите, какие приложения могут читать данные, скопированные в других приложениях, без вставки с вашей стороны</string>
+    <string name="app_default_clipboard_read_footer">"Приложения всегда могут прочитать текущие данные буфера обмена, если скопировали их сами.
+
+Для совместимости приложениям по-прежнему доступны метаданные буфера обмена: есть ли в нем данные, их тип и время копирования. Включенные сервисы специальных возможностей, которые могут просматривать контент на экране и взаимодействовать с ним, могут выполнять вставку и получать доступ к вставленным данным. Некоторые приложения и системные функции, включая способ ввода по умолчанию, всегда могут читать буфер обмена независимо от этих настроек."</string>
+    <string name="app_clipboard_read_allowed">Разрешить</string>
+    <string name="app_clipboard_read_allowed_summary">Это приложение может во время использования читать данные, скопированные в других приложениях</string>
+    <string name="app_clipboard_read_blocked">Только вставка</string>
+    <string name="app_clipboard_read_blocked_summary">Это приложение может читать только то, что скопировало само или что вы в него вставили</string>
+    <string name="app_clipboard_read_dvr_default_setting">Как в системной настройке доступа к буферу обмена</string>
+    <string name="app_clipboard_read_ir_is_system_app">Этот параметр не действует для системных приложений</string>
+    <string name="app_clipboard_read_ir_is_default_ime">У способа ввода по умолчанию всегда есть доступ к буферу обмена</string>
+    <string name="app_clipboard_read_footer">"Внимание! При выборе варианта «Только вставка» приложение может перестать работать. Этот параметр определяет, может ли приложение читать данные, скопированные в других приложениях, например текст, изображения и ссылки.
+
+Для совместимости приложению по-прежнему доступны метаданные буфера обмена: есть ли в нем данные, их тип и время копирования. Включенные сервисы специальных возможностей, которые могут просматривать контент на экране и взаимодействовать с ним, могут выполнять вставку в этом приложении и получать доступ к вставленным данным."</string>
+    <string name="app_clipboard_read_shared_uid_warning">"Настройка доступа к буферу обмена, настройка сообщений о блокировке и временный доступ при вставке общие для этих приложений:
+%1$s"</string>
+</resources>
