@@ -22,7 +22,11 @@ public class BatterySettingsFeatureProviderGoogleImpl extends BatterySettingsFea
 
     @Override
     public boolean isChargingOptimizationMode(@NonNull Context context, boolean isLongLife) {
-        return isLongLife && BatteryChargeLimit.isChargeLimitEnabled(context);
+        if (!BatteryChargeLimit.isChargeLimitEnabled(context)) {
+            return false;
+        }
+        // Other levels are not set through the long life policy
+        return isLongLife || !BatteryChargeLimit.isLongLifeLevel(BatteryChargeLimit.getLevel(context));
     }
 
     @Nullable
@@ -33,7 +37,7 @@ public class BatterySettingsFeatureProviderGoogleImpl extends BatterySettingsFea
             int pluggedStatus,
             long chargeRemainingTimeMs,
             long currentTimeMs) {
-        if (batteryLevel >= BatteryChargeLimit.CHARGE_LEVEL) {
+        if (batteryLevel >= BatteryChargeLimit.getLevel(context)) {
             return context.getString(R.string.charging_optimization_reach_limit_remaining_time_label);
         }
         if (chargeRemainingTimeMs <= 0) {
@@ -53,7 +57,7 @@ public class BatterySettingsFeatureProviderGoogleImpl extends BatterySettingsFea
             String batteryPercentageString,
             long chargeRemainingTimeMs,
             long currentTimeMs) {
-        if (batteryLevel >= BatteryChargeLimit.CHARGE_LEVEL) {
+        if (batteryLevel >= BatteryChargeLimit.getLevel(context)) {
             return context.getString(R.string.charging_optimization_reach_limit_charge_label,
                     batteryPercentageString);
         }

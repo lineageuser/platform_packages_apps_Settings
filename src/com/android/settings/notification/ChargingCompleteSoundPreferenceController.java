@@ -46,7 +46,7 @@ public class ChargingCompleteSoundPreferenceController extends BasePreferenceCon
             }
             final String when = BatteryChargeLimit.isChargeLimitEnabled(mContext)
                     ? mContext.getString(R.string.charging_complete_sound_when_limit,
-                            BatteryChargeLimit.CHARGE_LEVEL)
+                            BatteryChargeLimit.getLevel(mContext))
                     : mContext.getString(R.string.charging_complete_sound_when_full);
             final CharSequence summary = title != null ? title + " · " + when : when;
             ThreadUtils.postOnMainThread(() -> preference.setSummary(summary));

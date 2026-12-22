@@ -15,4 +15,8 @@
         <item>1700</item>
         <item>2000</item>
     </string-array>
+
+    <!-- Let the user choose the level of the charging limit. Needs the device's init to apply
+         persist.sys.charge_limit_start / persist.sys.charge_limit_stop to the charger. -->
+    <bool name="config_show_charge_limit_level">true</bool>
 </resources>

@@ -149,4 +149,7 @@
         <item quantity="other">Восстановлено %d настройки</item>
     </plurals>
     <string name="system_settings_restore_failed">Не удалось восстановить настройки. Проверьте, что это файл копии настроек.</string>
+
+    <!-- Battery level at which charging stops -->
+    <string name="charge_limit_level_title">Лимит заряда</string>
 </resources>
