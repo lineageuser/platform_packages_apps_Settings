@@ -76,7 +76,7 @@
 
     <!-- Double tap to sleep -->
     <string name="status_bar_double_tap_to_sleep_title">Двойное касание для сна</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Дважды коснитесь строки состояния или экрана блокировки, чтобы выключить экран</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Дважды коснитесь строки состояния, экрана блокировки или пустого места на рабочем столе, чтобы выключить экран</string>
 
     <!-- Wake on plug -->
     <string name="wake_when_plugged_or_unplugged_title">Включение при зарядке</string>
