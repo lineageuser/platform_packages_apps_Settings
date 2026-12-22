@@ -22,8 +22,8 @@ import androidx.preference.Preference;
 import androidx.preference.TwoStatePreference;
 
 import com.android.internal.widget.LockPatternUtils;
+import com.android.settings.R;
 import com.android.settings.core.PreferenceControllerMixin;
-import com.android.settings.password.ChooseLockPatternSize;
 import com.android.settingslib.core.AbstractPreferenceController;
 
 public abstract class AbstractPatternSwitchPreferenceController
@@ -44,7 +44,8 @@ public abstract class AbstractPatternSwitchPreferenceController
 
     @Override
     public boolean isAvailable() {
-        return ChooseLockPatternSize.isSupported(mContext) && isPatternLock();
+        return mContext.getResources().getBoolean(R.bool.config_show_lock_pattern_switches)
+                && isPatternLock();
     }
 
     @Override

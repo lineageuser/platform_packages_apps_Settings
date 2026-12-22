@@ -28,9 +28,12 @@
         <item>60000</item>
     </string-array>
 
-    <!-- Offer patterns larger than 3x3 and the switches for the dots and the wrong pattern.
-         Don't enable it before the lock screen (SystemUI's bouncer with scene_container) and the
-         credential prompt follow LockPatternUtils.getLockPatternSize(): a larger pattern can't be
-         drawn there, which locks the user out for good. -->
-    <bool name="config_show_lock_pattern_options">false</bool>
+    <!-- Offer patterns larger than 3x3. The lock screen (SystemUI's bouncer with scene_container)
+         and the credential prompt have to follow LockPatternUtils.getLockPatternSize(): a larger
+         pattern can't be drawn otherwise, which locks the user out for good. -->
+    <bool name="config_show_lock_pattern_options">true</bool>
+
+    <!-- Offer the switches for the dots and the wrong pattern. The bouncer of scene_container
+         doesn't follow them. -->
+    <bool name="config_show_lock_pattern_switches">false</bool>
 </resources>
