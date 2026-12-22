@@ -527,7 +527,11 @@ public class FingerprintEnrollEnrolling extends BiometricsEnrollEnrolling {
     }
 
     protected Intent getFinishIntent() {
-        return new Intent(this, FingerprintEnrollFinish.class);
+        final Intent intent = new Intent(this, FingerprintEnrollFinish.class);
+        if (getIntent().getBooleanExtra(PanicFingerprintActivity.EXTRA_PANIC_FINGER, false)) {
+            intent.putExtra(PanicFingerprintActivity.EXTRA_PANIC_FINGER, true);
+        }
+        return intent;
     }
 
     private void updateTitleAndDescription(boolean force) {

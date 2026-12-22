@@ -123,8 +123,10 @@ public class FingerprintEnrollFinish extends BiometricEnrollBase {
         FooterButton addButton = mFooterBarMixin.getSecondaryButton();
 
         final FingerprintManager fpm = Utils.getFingerprintManagerOrNull(this);
-        boolean hideAddAnother = false;
-        if (fpm != null) {
+        // Another finger would unlock the phone, only the first one becomes the panic finger
+        boolean hideAddAnother = getIntent().getBooleanExtra(
+                PanicFingerprintActivity.EXTRA_PANIC_FINGER, false);
+        if (!hideAddAnother && fpm != null) {
             final List<FingerprintSensorPropertiesInternal> props =
                     fpm.getSensorPropertiesInternal();
             int maxEnrollments = props.get(0).maxEnrollmentsPerUser;

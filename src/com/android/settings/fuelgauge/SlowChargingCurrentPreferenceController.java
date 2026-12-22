@@ -23,8 +23,8 @@ public class SlowChargingCurrentPreferenceController extends BasePreferenceContr
 
     static final String KEY = "slow_charging_current";
 
-    private static final String PROP_CURRENT_MA = "persist.sys.slow_charge_ma";
-    private static final String DEFAULT_CURRENT_MA = "1500";
+    static final String PROP_CURRENT_MA = "persist.sys.slow_charge_ma";
+    private static final String DEFAULT_CURRENT_MA = "1700";
 
     public SlowChargingCurrentPreferenceController(Context context, String key) {
         super(context, key);

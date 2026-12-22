@@ -19,6 +19,7 @@ package com.android.settings.backup
 import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.Intent.EXTRA_USER
+import android.os.Bundle
 import android.os.UserHandle
 import android.os.UserHandle.myUserId
 import android.os.UserManager
@@ -65,6 +66,14 @@ class AccountsAndBackupDashboardFragment : CatalystFragment() {
 
     override fun getPreferenceScreenBindingKey(context: Context) = AccountsAndBackupScreen.KEY
 
+    override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
+        super.onCreatePreferences(savedInstanceState, rootKey)
+        // These entries only back up the current user, not the profile of the tab
+        if (user.identifier != myUserId()) {
+            OWN_USER_KEYS.forEach { findPreference<Preference>(it)?.isVisible = false }
+        }
+    }
+
     override fun onPreferenceTreeClick(preference: Preference): Boolean {
         if (preference.key == ManageAccountsScreen.KEY) {
             arguments?.getInt(EXTRA_PROFILE, PERSONAL)?.let { profileType ->
@@ -81,6 +90,9 @@ class AccountsAndBackupDashboardFragment : CatalystFragment() {
     }
 
     companion object {
+        private val OWN_USER_KEYS =
+            listOf("accounts_and_backup_backup", "accounts_and_backup_system_settings")
+
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER: BaseSearchIndexProvider =
             object : BaseSearchIndexProvider() {

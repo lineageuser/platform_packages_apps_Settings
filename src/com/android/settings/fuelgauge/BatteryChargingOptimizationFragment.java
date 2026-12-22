@@ -37,6 +37,13 @@ public class BatteryChargingOptimizationFragment extends BoolSettingFragment {
         return true;
     }
 
+    /** Applies the limit that is stored in the settings, after they were changed elsewhere. */
+    public static boolean applySavedLimit(Context ctx) {
+        return BatteryChargeLimit.isGoogleDevice()
+                && applyLimit(BatteryChargeLimit.getSetting().get(ctx),
+                        BatteryChargeLimit.getLevel(ctx));
+    }
+
     private SliderPreference levelSlider;
 
     @Override

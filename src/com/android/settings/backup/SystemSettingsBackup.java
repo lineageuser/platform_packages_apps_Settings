@@ -28,6 +28,9 @@ import android.provider.Settings;
 import android.util.Log;
 import android.view.Display;
 
+import com.android.settings.fuelgauge.BatteryChargingOptimizationFragment;
+import com.android.settings.fuelgauge.SlowChargingPreferenceController;
+
 import org.json.JSONException;
 import org.json.JSONObject;
 
@@ -63,6 +66,7 @@ public final class SystemSettingsBackup {
     private static final String KEY_LINEAGE_GLOBAL = "lineage_global";
     private static final String KEY_VOLUMES = "volumes";
     private static final String KEY_BRIGHTNESS = "brightness";
+    private static final String KEY_SLOW_CHARGING = "slow_charging";
 
     // Same lists and order as frameworks/base/packages/SettingsProvider/src/android/provider/
     // settings/backup, without the wearable settings and the ringtones, whose media URIs don't
@@ -586,11 +590,18 @@ public final class SystemSettingsBackup {
             "lineage_sidebar_enabled",
             "lineage_sidebar_apps",
             "lineage_sidebar_handle_y",
+            // Restart submenu of the power menu and length of long screenshots
+            "advanced_reboot",
+            "screenshot.scroll_max_pages",
     };
 
     private static final String[] EXTRA_GLOBAL_KEYS = {
             Settings.Global.HEADS_UP_NOTIFICATIONS_ENABLED,
             Settings.Global.WIFI_SCAN_ALWAYS_AVAILABLE,
+            "charging_complete_sound",
+            // Applied to the charger separately, see restoreChargeLimit()
+            Settings.Global.BATTERY_CHARGE_LIMIT,
+            Settings.Global.BATTERY_CHARGE_LIMIT_LEVEL,
     };
 
     // Settings ported from LineageSettings, same names, stored in Settings.System/Secure/Global
@@ -709,7 +720,8 @@ public final class SystemSettingsBackup {
                 .put(KEY_LINEAGE_SECURE, lineageSecure)
                 .put(KEY_LINEAGE_GLOBAL, lineageGlobal)
                 .put(KEY_VOLUMES, volumes)
-                .put(KEY_BRIGHTNESS, brightness);
+                .put(KEY_BRIGHTNESS, brightness)
+                .put(KEY_SLOW_CHARGING, SlowChargingPreferenceController.save(context));
 
         try (OutputStream out = cr.openOutputStream(uri, "wt")) {
             if (out == null) {
@@ -765,6 +777,9 @@ public final class SystemSettingsBackup {
         if (restoreBrightness(context, root)) {
             changed++;
         }
+        restoreChargeLimit(context, root.optJSONObject(KEY_GLOBAL));
+        changed += SlowChargingPreferenceController.restore(context,
+                root.optJSONObject(KEY_SLOW_CHARGING));
         return changed;
     }
 
@@ -901,6 +916,13 @@ public final class SystemSettingsBackup {
         }
         displayManager.setBrightness(Display.DEFAULT_DISPLAY, (float) brightness);
         return true;
+    }
+
+    private static void restoreChargeLimit(Context context, JSONObject table) {
+        if (table != null && table.has(Settings.Global.BATTERY_CHARGE_LIMIT)
+                && !BatteryChargingOptimizationFragment.applySavedLimit(context)) {
+            Log.w(TAG, "Can't apply the charging limit");
+        }
     }
 
     private static void sendSettingRestored(Context context, String packageName, String name,

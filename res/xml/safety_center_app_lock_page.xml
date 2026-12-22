@@ -44,6 +44,22 @@
 
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:key="app_lock_grace_period_category"
+        settings:searchable="false">
+
+        <!-- Milliseconds, the default is config_appLockGracePeriodMs -->
+        <com.android.settings.custom.preference.SecureSettingListPreference
+            android:key="app_lock_grace_period"
+            android:title="@string/app_lock_grace_period_title"
+            android:defaultValue="5000"
+            android:entries="@array/app_lock_grace_period_entries"
+            android:entryValues="@array/app_lock_grace_period_values"
+            settings:useSimpleSummaryProvider="true"
+            settings:searchable="false" />
+
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+
     <com.android.settingslib.widget.ZeroStatePreference
         android:key="app_lock_zero_state"
         android:title="@string/app_lock_zero_state_title"

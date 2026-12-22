@@ -19,4 +19,18 @@
     <!-- Let the user choose the level of the charging limit. Needs the device's init to apply
          persist.sys.charge_limit_start / persist.sys.charge_limit_stop to the charger. -->
     <bool name="config_show_charge_limit_level">true</bool>
+
+    <!-- Values of Settings.Secure.APP_LOCK_GRACE_PERIOD -->
+    <string-array name="app_lock_grace_period_values" translatable="false">
+        <item>0</item>
+        <item>5000</item>
+        <item>30000</item>
+        <item>60000</item>
+    </string-array>
+
+    <!-- Offer patterns larger than 3x3 and the switches for the dots and the wrong pattern.
+         Don't enable it before the lock screen (SystemUI's bouncer with scene_container) and the
+         credential prompt follow LockPatternUtils.getLockPatternSize(): a larger pattern can't be
+         drawn there, which locks the user out for good. -->
+    <bool name="config_show_lock_pattern_options">false</bool>
 </resources>

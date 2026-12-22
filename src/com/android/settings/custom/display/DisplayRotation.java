@@ -72,11 +72,6 @@ public class DisplayRotation extends CustomDashboardFragment {
                 RotationPolicy.setRotationLockForAccessibility(requireContext(), !isChecked,
                         /* caller= */ "DisplayRotation"));
 
-        if (!getResources().getBoolean(
-                com.android.internal.R.bool.config_enableLockScreenRotation)) {
-            findPreference(KEY_LOCKSCREEN_ROTATION).setVisible(false);
-        }
-
         mRotation0Pref = findPreference(ROTATION_0_PREF);
         mRotation90Pref = findPreference(ROTATION_90_PREF);
         mRotation180Pref = findPreference(ROTATION_180_PREF);

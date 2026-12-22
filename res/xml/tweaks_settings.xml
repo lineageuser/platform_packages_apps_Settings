@@ -31,5 +31,12 @@
             android:summary="@string/display_rotation_summary"
             android:fragment="com.android.settings.custom.display.DisplayRotation" />
 
+        <!-- The backup screen is replaced by the backup app (Seedvault), so it is here -->
+        <Preference
+            android:key="system_settings_backup"
+            android:title="@string/system_settings_backup_title"
+            android:summary="@string/system_settings_backup_summary"
+            android:fragment="com.android.settings.backup.SystemSettingsBackupFragment" />
+
     </PreferenceCategory>
 </PreferenceScreen>

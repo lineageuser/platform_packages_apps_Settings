@@ -56,6 +56,8 @@ public class SaveAndFinishWorker extends Fragment {
     private LockscreenCredential mChosenCredential;
     private LockscreenCredential mCurrentCredential;
 
+    private byte mPatternSize = LockPatternUtils.PATTERN_SIZE_DEFAULT;
+
     private boolean mBlocking;
 
     @Override
@@ -116,6 +118,10 @@ public class SaveAndFinishWorker extends Fragment {
         } catch (RuntimeException e) {
             Log.e(TAG, "Failed to set lockscreen credential", e);
             return Pair.create(false, null);
+        }
+        // Only once the new pattern is in place: until then the old one needs its own size
+        if (mChosenCredential.isPattern()) {
+            mUtils.setLockPatternSize(mPatternSize, userId);
         }
 
         unifyProfileCredentialIfRequested();
@@ -186,6 +192,12 @@ public class SaveAndFinishWorker extends Fragment {
 
     public SaveAndFinishWorker setReturnCredentials(boolean value) {
         mReturnCredentials = value;
+        return this;
+    }
+
+    /** Sets the grid size of the chosen pattern, 3x3 by default. */
+    public SaveAndFinishWorker setPatternSize(byte patternSize) {
+        mPatternSize = patternSize;
         return this;
     }
 

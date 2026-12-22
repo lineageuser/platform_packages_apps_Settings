@@ -9,10 +9,10 @@
     <string name="radio_info_title">Radio info</string>
 
     <!-- Back gesture -->
-    <string name="back_gesture_inset_scale_left_title">Left back gesture</string>
-    <string name="back_gesture_inset_scale_left_summary">Disable back gesture from left side of the screen</string>
-    <string name="back_gesture_inset_scale_right_title">Right back gesture</string>
-    <string name="back_gesture_inset_scale_right_summary">Disable back gesture from right side of the screen</string>
+    <string name="back_gesture_inset_scale_left_title">Back gesture on the left</string>
+    <string name="back_gesture_inset_scale_left_summary">Swipe from the left edge of the screen to go back</string>
+    <string name="back_gesture_inset_scale_right_title">Back gesture on the right</string>
+    <string name="back_gesture_inset_scale_right_summary">Swipe from the right edge of the screen to go back</string>
 
     <!-- Gesture navigation: keyboard space -->
     <string name="ime_nav_bar_space_hidden_title">Hide space under keyboard</string>
@@ -134,7 +134,7 @@
     <string name="system_settings_backup_create_summary">Save the settings to a file of your choice</string>
     <string name="system_settings_backup_restore_title">Restore</string>
     <string name="system_settings_backup_restore_summary">Apply the settings from a backup file</string>
-    <string name="system_settings_backup_footer">Saves display, sound, gestures, accessibility, quick settings tiles and Tweaks settings. Apps, Wi‑Fi networks, the screen lock and developer options aren\'t included.</string>
+    <string name="system_settings_backup_footer">Saves display, sound, charging, gestures, accessibility, quick settings tiles and Tweaks settings. Apps, Wi‑Fi networks, the screen lock and developer options aren\'t included.</string>
     <plurals name="system_settings_backup_done">
         <item quantity="one">Saved %d setting</item>
         <item quantity="other">Saved %d settings</item>
@@ -151,4 +151,22 @@
 
     <!-- Battery level at which charging stops -->
     <string name="charge_limit_level_title">Charging limit</string>
+
+    <!-- Lock pattern -->
+    <string name="lock_pattern_size_3" translatable="false">3 \u00d7 3</string>
+    <string name="lock_pattern_size_4" translatable="false">4 \u00d7 4</string>
+    <string name="lock_pattern_size_5" translatable="false">5 \u00d7 5</string>
+    <string name="lock_pattern_size_6" translatable="false">6 \u00d7 6</string>
+    <string name="lock_settings_picker_pattern_size_message">Choose a pattern size</string>
+    <string name="lockpattern_settings_enable_error_path_title">Show pattern error</string>
+    <string name="lockpattern_settings_enable_dots_title">Show pattern dots</string>
+
+    <!-- App lock: how long an app stays unlocked after leaving it -->
+    <string name="app_lock_grace_period_title">Lock again</string>
+    <string-array name="app_lock_grace_period_entries">
+        <item>Immediately</item>
+        <item>After 5 seconds</item>
+        <item>After 30 seconds</item>
+        <item>After 1 minute</item>
+    </string-array>
 </resources>

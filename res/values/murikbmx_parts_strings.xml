@@ -114,7 +114,7 @@
     <string name="quick_tap_sensitivity_title">Back tap sensitivity</string>
     <string name="screenshot_category_title">Screenshot</string>
     <string name="swap_volume_buttons_summary">Swap volume buttons when the screen is rotated</string>
-    <string name="swap_volume_buttons_title">Reorient</string>
+    <string name="swap_volume_buttons_title">Swap volume buttons on rotation</string>
     <string name="torch_long_press_power_gesture_desc">Activate the torch by long pressing the power button while the display is off</string>
     <string name="torch_long_press_power_gesture_title">Long press for torch</string>
     <string name="torch_long_press_power_timeout_10min">10 minutes</string>

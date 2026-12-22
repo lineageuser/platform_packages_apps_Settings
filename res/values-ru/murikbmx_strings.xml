@@ -9,10 +9,10 @@
     <string name="radio_info_title">Информация о радиомодуле</string>
 
     <!-- Back gesture -->
-    <string name="back_gesture_inset_scale_left_title">Левый жест назад</string>
-    <string name="back_gesture_inset_scale_left_summary">Отключить жест «Назад» с левой стороны экрана</string>
-    <string name="back_gesture_inset_scale_right_title">Правый жест назад</string>
-    <string name="back_gesture_inset_scale_right_summary">Отключить жест «Назад» с правой стороны экрана</string>
+    <string name="back_gesture_inset_scale_left_title">Жест «Назад» слева</string>
+    <string name="back_gesture_inset_scale_left_summary">Проведите от левого края экрана, чтобы вернуться назад</string>
+    <string name="back_gesture_inset_scale_right_title">Жест «Назад» справа</string>
+    <string name="back_gesture_inset_scale_right_summary">Проведите от правого края экрана, чтобы вернуться назад</string>
 
     <!-- Gesture navigation: keyboard space -->
     <string name="ime_nav_bar_space_hidden_title">Убрать место под клавиатурой</string>
@@ -120,7 +120,7 @@
 
     <!-- Battery charged sound -->
     <string name="charging_complete_sound_title">Батарея заряжена</string>
-    <string name="charging_complete_sound_when_limit">при %1$d%% (лимит зарядки) и 100%%</string>
+    <string name="charging_complete_sound_when_limit">при %1$d%% (лимит заряда) и 100%%</string>
     <string name="charging_complete_sound_when_full">при 100%%</string>
     <string name="charging_complete_sound_silent">Без звука</string>
 
@@ -131,7 +131,7 @@
     <string name="system_settings_backup_create_summary">Сохранить настройки в выбранный файл</string>
     <string name="system_settings_backup_restore_title">Восстановить</string>
     <string name="system_settings_backup_restore_summary">Применить настройки из файла копии</string>
-    <string name="system_settings_backup_footer">Сохраняются экран, звук, жесты, спец. возможности, плитки быстрых настроек и настройки из раздела «Тонкая настройка». Приложения, сети Wi‑Fi, блокировка экрана и параметры разработчика не сохраняются.</string>
+    <string name="system_settings_backup_footer">Сохраняются экран, звук, зарядка, жесты, спец. возможности, плитки быстрых настроек и настройки из раздела «Тонкая настройка». Приложения, сети Wi‑Fi, блокировка экрана и параметры разработчика не сохраняются.</string>
     <plurals name="system_settings_backup_done">
         <item quantity="one">Сохранена %d настройка</item>
         <item quantity="few">Сохранено %d настройки</item>
@@ -152,4 +152,18 @@
 
     <!-- Battery level at which charging stops -->
     <string name="charge_limit_level_title">Лимит заряда</string>
+
+    <!-- Lock pattern -->
+    <string name="lock_settings_picker_pattern_size_message">Выберите размер графического ключа</string>
+    <string name="lockpattern_settings_enable_error_path_title">Показывать неверный графический ключ</string>
+    <string name="lockpattern_settings_enable_dots_title">Показывать точки графического ключа</string>
+
+    <!-- App lock: how long an app stays unlocked after leaving it -->
+    <string name="app_lock_grace_period_title">Повторная блокировка</string>
+    <string-array name="app_lock_grace_period_entries">
+        <item>Сразу</item>
+        <item>Через 5 секунд</item>
+        <item>Через 30 секунд</item>
+        <item>Через 1 минуту</item>
+    </string-array>
 </resources>

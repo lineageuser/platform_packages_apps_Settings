@@ -31,6 +31,24 @@
 
     <PreferenceCategory
         android:key="accounts_and_backup_backup_category"
-        android:title="@string/accounts_and_backup_backup_category_title" />
+        android:title="@string/accounts_and_backup_backup_category_title">
+
+        <!-- Google's backup app adds its entries here, without it there are only these -->
+        <Preference
+            android:key="accounts_and_backup_backup"
+            android:title="@string/privacy_settings_title"
+            settings:searchable="false">
+            <intent android:action="com.android.settings.BACKUP_SETTINGS"
+                android:targetPackage="com.android.settings"
+                android:targetClass="com.android.settings.backup.UserBackupSettingsActivity" />
+        </Preference>
+
+        <Preference
+            android:key="accounts_and_backup_system_settings"
+            android:title="@string/system_settings_backup_title"
+            android:summary="@string/system_settings_backup_summary"
+            android:fragment="com.android.settings.backup.SystemSettingsBackupFragment"
+            settings:searchable="false" />
+    </PreferenceCategory>
 
 </PreferenceScreen>

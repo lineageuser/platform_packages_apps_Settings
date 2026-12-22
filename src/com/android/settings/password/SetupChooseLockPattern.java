@@ -52,7 +52,8 @@ import java.util.List;
 public class SetupChooseLockPattern extends ChooseLockPattern {
 
     public static Intent modifyIntentForSetup(Context context, Intent chooseLockPatternIntent) {
-        chooseLockPatternIntent.setClass(context, SetupChooseLockPattern.class);
+        ChooseLockPatternSize.insertInto(context, chooseLockPatternIntent,
+                SetupChooseLockPattern.class);
         chooseLockPatternIntent.putExtra(ChooseLockSettingsHelper.EXTRA_KEY_USE_EXPRESSIVE_STYLE,
                 ThemeHelper.shouldApplyGlifExpressiveStyle(context));
         return chooseLockPatternIntent;

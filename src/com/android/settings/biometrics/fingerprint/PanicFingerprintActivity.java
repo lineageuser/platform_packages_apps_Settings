@@ -44,6 +44,9 @@ import java.util.List;
  */
 public class PanicFingerprintActivity extends Activity {
 
+    /** Marks the enrollment of the panic finger, where only one finger can be added. */
+    public static final String EXTRA_PANIC_FINGER = "panic_finger";
+
     private static final int REQUEST_CONFIRM = 1;
     private static final int REQUEST_ENROLL = 2;
 
@@ -136,6 +139,7 @@ public class PanicFingerprintActivity extends Activity {
         }
         final Intent intent = new Intent(this, FingerprintEnrollIntroduction.class);
         intent.putExtra(Intent.EXTRA_USER_ID, mUserId);
+        intent.putExtra(EXTRA_PANIC_FINGER, true);
         startActivityForResult(intent, REQUEST_ENROLL);
     }
 

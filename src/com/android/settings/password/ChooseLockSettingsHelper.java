@@ -480,6 +480,11 @@ public final class ChooseLockSettingsHelper {
                 requestWriteRepairModePassword);
 
         intent.setClassName(SETTINGS_PACKAGE_NAME, activityClass.getName());
+        if (ConfirmLockPattern.class.isAssignableFrom(activityClass)
+                && (userId == LockPatternUtils.USER_FRP
+                        || userId == LockPatternUtils.USER_REPAIR_MODE)) {
+            ChooseLockPatternSize.insertInto(mActivity, intent, activityClass);
+        }
         intent.putExtra(SettingsBaseActivity.EXTRA_PAGE_TRANSITION_TYPE,
                 SettingsTransitionHelper.TransitionType.TRANSITION_SLIDE);
 

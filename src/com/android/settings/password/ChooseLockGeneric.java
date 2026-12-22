@@ -106,6 +106,8 @@ import com.android.settings.search.SearchFeatureProvider;
 import com.android.settings.security.screenlock.AutoPinConfirmPreferenceController;
 import com.android.settings.security.screenlock.KeyguardCameraPrefController;
 import com.android.settings.security.screenlock.LockAfterTimeoutPreferenceController;
+import com.android.settings.security.screenlock.PatternDotsVisiblePreferenceController;
+import com.android.settings.security.screenlock.PatternErrorVisiblePreferenceController;
 import com.android.settings.security.screenlock.PatternVisiblePreferenceController;
 import com.android.settings.security.screenlock.PinPrivacyPreferenceController;
 import com.android.settings.security.screenlock.PowerButtonInstantLockPreferenceController;
@@ -843,6 +845,10 @@ public class ChooseLockGeneric extends SettingsActivity {
                     getContext(), mUserId, mLockPatternUtils, this);
 
             mUnlockSettingsControllers.add(mPatternVisiblePreferenceController);
+            mUnlockSettingsControllers.add(new PatternErrorVisiblePreferenceController(
+                    getContext(), mUserId, mLockPatternUtils));
+            mUnlockSettingsControllers.add(new PatternDotsVisiblePreferenceController(
+                    getContext(), mUserId, mLockPatternUtils));
             mUnlockSettingsControllers.add(mPinPrivacyPreferenceController);
             mUnlockSettingsControllers.add(mPowerButtonInstantLockPreferenceController);
             mUnlockSettingsControllers.add(mLockAfterTimeoutPreferenceController);

@@ -53,6 +53,7 @@ import com.android.settings.SetupWizardUtils;
 import com.android.settings.biometrics.face.FaceEnroll;
 import com.android.settings.biometrics.fingerprint.FingerprintEnroll;
 import com.android.settings.biometrics.fingerprint.FingerprintEnrollActivityClassProvider;
+import com.android.settings.biometrics.fingerprint.PanicFingerprintActivity;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.password.ChooseLockGeneric;
 import com.android.settings.password.ChooseLockSettingsHelper;
@@ -442,6 +443,10 @@ public class BiometricUtils {
         if (pendingIntent != null) {
             toIntent.putExtra(MultiBiometricEnrollHelper.EXTRA_ENROLL_AFTER_FINGERPRINT,
                     pendingIntent);
+        }
+
+        if (fromIntent.getBooleanExtra(PanicFingerprintActivity.EXTRA_PANIC_FINGER, false)) {
+            toIntent.putExtra(PanicFingerprintActivity.EXTRA_PANIC_FINGER, true);
         }
     }
 

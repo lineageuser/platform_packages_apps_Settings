@@ -26,6 +26,8 @@ import android.provider.Settings;
 import android.view.Display;
 import android.view.WindowManager;
 
+import androidx.preference.TwoStatePreference;
+
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.search.BaseSearchIndexProvider;
@@ -54,6 +56,8 @@ public class GestureNavigationSettingsFragment extends DashboardFragment {
 
     private static final String LEFT_EDGE_SEEKBAR_KEY = "gesture_left_back_sensitivity";
     private static final String RIGHT_EDGE_SEEKBAR_KEY = "gesture_right_back_sensitivity";
+    // Suffix of the shared preferences with the sensitivity of a side while its gesture is off
+    private static final String SAVED_SCALE_SUFFIX = "_saved";
     private static final String GESTURE_TUTORIAL_KEY = "assistant_gesture_navigation_tutorial";
     final Intent mLaunchTutorialIntent =  new Intent(ACTION_GESTURE_SANDBOX)
             .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
@@ -158,8 +162,10 @@ public class GestureNavigationSettingsFragment extends DashboardFragment {
         final String settingsKey = key == LEFT_EDGE_SEEKBAR_KEY
                 ? Settings.Secure.BACK_GESTURE_INSET_SCALE_LEFT
                 : Settings.Secure.BACK_GESTURE_INSET_SCALE_RIGHT;
-        final float initScale = Settings.Secure.getFloat(
+        final float currentScale = Settings.Secure.getFloat(
                 getContext().getContentResolver(), settingsKey, 1.0f);
+        final boolean gestureEnabled = currentScale > 0;
+        final float initScale = gestureEnabled ? currentScale : getSavedScale(settingsKey);
 
         int minDistanceIndex = getInsetScale(mBackGestureInsetScales, initScale);
         pref.setValue(minDistanceIndex);
@@ -172,6 +178,7 @@ public class GestureNavigationSettingsFragment extends DashboardFragment {
             pref.setSliderStateDescription(formatStateDescription(pref, (int) v));
             return true;
         });
+        initGestureSwitch(settingsKey, pref, gestureEnabled);
         // Fade the indicator out once the slider is released.
         pref.setExtraTouchListener(new Slider.OnSliderTouchListener() {
             @Override
@@ -182,6 +189,33 @@ public class GestureNavigationSettingsFragment extends DashboardFragment {
                 mIndicatorView.setIndicatorWidth(0, key == LEFT_EDGE_SEEKBAR_KEY);
             }
         });
+    }
+
+    /** The gesture of a side is off when its scale is 0, the slider keeps the sensitivity. */
+    private void initGestureSwitch(String settingsKey, SliderPreference slider, boolean enabled) {
+        final TwoStatePreference pref = getPreferenceScreen().findPreference(settingsKey);
+        if (pref == null) {
+            return;
+        }
+        pref.setChecked(enabled);
+        slider.setEnabled(enabled);
+        pref.setOnPreferenceChangeListener((p, v) -> {
+            final boolean checked = (Boolean) v;
+            final float scale = mBackGestureInsetScales[slider.getValue()];
+            if (!checked) {
+                getPreferenceManager().getSharedPreferences().edit()
+                        .putFloat(settingsKey + SAVED_SCALE_SUFFIX, scale).apply();
+            }
+            Settings.Secure.putFloat(getContext().getContentResolver(), settingsKey,
+                    checked ? scale : 0f);
+            slider.setEnabled(checked);
+            return true;
+        });
+    }
+
+    private float getSavedScale(String settingsKey) {
+        return getPreferenceManager().getSharedPreferences()
+                .getFloat(settingsKey + SAVED_SCALE_SUFFIX, 1.0f);
     }
 
     private CharSequence formatStateDescription(SliderPreference pref, int progress) {

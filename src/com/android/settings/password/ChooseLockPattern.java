@@ -116,7 +116,8 @@ public class ChooseLockPattern extends SettingsActivity {
         private final Intent mIntent;
 
         public IntentBuilder(Context context) {
-            mIntent = new Intent(context, ChooseLockPattern.class);
+            mIntent = new Intent();
+            ChooseLockPatternSize.insertInto(context, mIntent, ChooseLockPattern.class);
             mIntent.putExtra(ChooseLockGeneric.CONFIRM_CREDENTIALS, false);
             mIntent.putExtra(ChooseLockSettingsHelper.EXTRA_KEY_USE_EXPRESSIVE_STYLE,
                     ThemeHelper.shouldApplyGlifExpressiveStyle(context));
@@ -241,13 +242,9 @@ public class ChooseLockPattern extends SettingsActivity {
         /**
          * The patten used during the help screen to show how to draw a pattern.
          */
-        private final List<LockPatternView.Cell> mAnimatePattern =
-                Collections.unmodifiableList(Lists.newArrayList(
-                        LockPatternView.Cell.of(0, 0),
-                        LockPatternView.Cell.of(0, 1),
-                        LockPatternView.Cell.of(1, 1),
-                        LockPatternView.Cell.of(2, 1)
-                ));
+        private List<LockPatternView.Cell> mAnimatePattern;
+
+        private byte mPatternSize = LockPatternUtils.PATTERN_SIZE_DEFAULT;
 
         @Override
         public void onActivityResult(int requestCode, int resultCode,
@@ -332,7 +329,7 @@ public class ChooseLockPattern extends SettingsActivity {
                             "null chosen pattern in stage 'need to confirm");
                 }
                 try (LockscreenCredential confirmPattern =
-                             LockscreenCredential.createPattern(pattern)) {
+                             LockscreenCredential.createPattern(pattern, mPatternSize)) {
                     if (mChosenPattern.equals(confirmPattern)) {
                         addOnboardingAction(OnboardingAction.ACTION_CHOICE_CONFIRMED_VALUE);
                         updateStage(Stage.ChoiceConfirmed);
@@ -347,7 +344,7 @@ public class ChooseLockPattern extends SettingsActivity {
                     addOnboardingAction(OnboardingAction.ACTION_FIRST_CHOICE_INVALID_VALUE);
                     updateStage(Stage.ChoiceTooShort);
                 } else {
-                    mChosenPattern = LockscreenCredential.createPattern(pattern);
+                    mChosenPattern = LockscreenCredential.createPattern(pattern, mPatternSize);
                     addOnboardingAction(OnboardingAction.ACTION_FIRST_CHOICE_VALID_VALUE);
                     if (mInputMode == InputMode.Click) {
                         updateStage(Stage.NeedToConfirm);
@@ -674,6 +671,16 @@ public class ChooseLockPattern extends SettingsActivity {
             mLockPatternView.setFadePattern(false);
             mLockPatternView.setClickable(false);
             mLockPatternView.setClickInputSupported(isPatternInputClickSupported());
+            mPatternSize = getActivity().getIntent().getByteExtra(
+                    ChooseLockPatternSize.EXTRA_PATTERN_SIZE,
+                    LockPatternUtils.PATTERN_SIZE_DEFAULT);
+            mLockPatternView.setLockPatternSize(mPatternSize);
+            mAnimatePattern = Collections.unmodifiableList(Lists.newArrayList(
+                    LockPatternView.Cell.of(0, 0, mPatternSize),
+                    LockPatternView.Cell.of(0, 1, mPatternSize),
+                    LockPatternView.Cell.of(1, 1, mPatternSize),
+                    LockPatternView.Cell.of(2, 1, mPatternSize)
+            ));
 
             mFooterText = (TextView) view.findViewById(R.id.footerText);
 
@@ -726,7 +733,8 @@ public class ChooseLockPattern extends SettingsActivity {
                 }
                 if (savedInstanceState.containsKey(KEY_INPUT_PATTERN)) {
                     mInputPattern = LockPatternUtils.byteArrayToPattern(
-                            savedInstanceState.getString(KEY_INPUT_PATTERN).getBytes());
+                            savedInstanceState.getString(KEY_INPUT_PATTERN).getBytes(),
+                            mPatternSize);
                 }
 
                 updateStage(Stage.values()[savedInstanceState.getInt(KEY_UI_STAGE)]);
@@ -895,7 +903,8 @@ public class ChooseLockPattern extends SettingsActivity {
             }
 
             if (mInputPattern != null && !mInputPattern.isEmpty()) {
-                byte[] patternBytes = LockPatternUtils.patternToByteArray(mInputPattern);
+                byte[] patternBytes = LockPatternUtils.patternToByteArray(mInputPattern,
+                        mPatternSize);
                 if (patternBytes != null) {
                     outState.putString(KEY_INPUT_PATTERN, new String(patternBytes));
                 }
@@ -1019,6 +1028,7 @@ public class ChooseLockPattern extends SettingsActivity {
             mSaveAndFinishWorker = new SaveAndFinishWorker();
             mSaveAndFinishWorker
                     .setListener(this)
+                    .setPatternSize(mPatternSize)
                     .setRequestGatekeeperPasswordHandle(mRequestGatekeeperPassword)
                     .setRequestWriteRepairModePassword(mRequestWriteRepairModePassword);
 
