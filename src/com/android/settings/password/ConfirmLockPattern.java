@@ -692,8 +692,9 @@ public class ConfirmLockPattern extends ConfirmDeviceCredentialBaseActivity {
                         mInputPattern = pattern;
                     }
 
+                    @Override
                     public void onPatternDetected(List<LockPatternView.Cell> pattern,
-                                                  InputMode inputMode) {
+                            InputMode inputMode, byte patternSize) {
                         mInputMode = inputMode;
                         mInputPattern = pattern;
                         if (inputMode != InputMode.Click) {

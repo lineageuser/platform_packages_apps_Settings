@@ -306,8 +306,9 @@ public class ChooseLockPattern extends SettingsActivity {
                         mInputPattern = new ArrayList<LockPatternView.Cell>();
                     }
 
+                    @Override
                     public void onPatternDetected(List<LockPatternView.Cell> pattern,
-                                                  InputMode inputMode) {
+                            InputMode inputMode, byte patternSize) {
                         mInputMode = inputMode;
                         mInputPattern = pattern;
                         if (inputMode != InputMode.Click) {
