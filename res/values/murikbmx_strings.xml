@@ -122,9 +122,15 @@
     <string name="panic_fingerprint_enroll">Register</string>
 
     <!-- Battery charged sound -->
+    <string name="charging_started_sound_title">Wired charging</string>
+    <string name="wireless_charging_started_sound_title">Wireless charging</string>
+    <string name="charging_vibration_title">Vibrate when charging</string>
+    <string name="charging_disconnect_feedback_title">Signal when disconnected</string>
+    <string name="charging_disconnect_feedback_summary">Sound and vibration also when the charger is disconnected</string>
+    <string name="charging_started_sound_default">Default</string>
     <string name="charging_complete_sound_title">Battery charged</string>
     <string name="charging_complete_sound_when_limit">at %1$d%% (charging limit) and 100%%</string>
-    <string name="charging_complete_sound_when_full">at 100%%</string>
+    <string name="charging_complete_sound_when_full">at 100%</string>
     <string name="charging_complete_sound_silent">Silent</string>
 
     <!-- Backup: system settings -->
@@ -169,4 +175,45 @@
         <item>After 30 seconds</item>
         <item>After 1 minute</item>
     </string-array>
+
+    <!-- Battery info, one shot auto brightness, charging schedule, navigation buttons -->
+    <string name="battery_technology">Technology</string>
+    <string name="battery_technology_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
+    <string name="battery_health">Health</string>
+    <string name="battery_health_good">Good</string>
+    <string name="battery_health_overheat">Overheat</string>
+    <string name="battery_health_dead">Dead</string>
+    <string name="battery_health_over_voltage">Over voltage</string>
+    <string name="battery_health_unspecified_failure">Unspecified failure</string>
+    <string name="battery_health_cold">Cold</string>
+    <string name="battery_health_unknown">Unknown</string>
+    <string name="battery_temperature">Temperature</string>
+    <string name="battery_temperature_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
+    <string name="battery_voltage">Voltage</string>
+    <string name="battery_voltage_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
+    <string name="battery_design_capacity">Design capacity</string>
+    <string name="battery_design_capacity_summary">%1$d mAh</string>
+    <string name="battery_design_capacity_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
+    <string name="battery_maximum_capacity">Maximum capacity</string>
+    <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="battery_maximum_capacity_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
+    <string name="auto_brightness_one_shot_title">One shot auto-brightness</string>
+    <string name="auto_brightness_one_shot_summary">Brightness adjustment will only occur at the moment the screen is turned on</string>
+    <string name="navigation_bar_back_long_press_title">Back long press action</string>
+    <string name="navigation_bar_home_long_press_title">Home long press action</string>
+    <string name="navigation_bar_home_double_tap_title">Home double tap action</string>
+    <string name="navigation_bar_app_switch_long_press_title">Recents long press action</string>
+    <string name="charging_schedule_title">Charging on a schedule</string>
+    <string name="charging_schedule_mode_title">Schedule</string>
+    <string name="charging_schedule_mode_off">Off</string>
+    <string name="charging_schedule_mode_alarm">By the alarm</string>
+    <string name="charging_schedule_mode_custom">Custom time</string>
+    <string name="charging_schedule_start_title">Start time</string>
+    <string name="charging_schedule_target_title">Charged by</string>
+    <string name="charging_schedule_limit_on">Not used while the charge limit is on</string>
+    <string name="charging_schedule_summary_custom">Fully charged by %1$s</string>
+    <string name="charging_schedule_footer" formatted="false">During the schedule the battery is held at 80% and charges to 100% right before the needed time. With \"By the alarm\" the schedule starts 9 hours before the next alarm. Without an alarm the phone charges as usual.</string>
+    <string name="navigation_buttons_category_title">Navigation buttons</string>
+    <string name="navigation_buttons_gesture_mode">Only with 3-button navigation</string>
+    <string name="hardware_keys_action_default">System default</string>
 </resources>

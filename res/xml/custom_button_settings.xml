@@ -42,6 +42,48 @@
             android:defaultValue="2" />
     </PreferenceCategory>
 
+    <!-- Long press and double tap of the navigation bar buttons -->
+    <PreferenceCategory
+        android:key="navigation_buttons_category"
+        android:title="@string/navigation_buttons_category_title">
+
+        <com.android.settings.custom.preference.SystemSettingListPreference
+            android:key="key_back_long_press_action"
+            android:title="@string/navigation_bar_back_long_press_title"
+            android:dialogTitle="@string/navigation_bar_back_long_press_title"
+            android:entries="@array/hardware_keys_action_entries"
+            android:entryValues="@array/hardware_keys_action_values"
+            android:defaultValue="0"
+            app:useSimpleSummaryProvider="true" />
+
+        <com.android.settings.custom.preference.SystemSettingListPreference
+            android:key="key_home_long_press_action"
+            android:title="@string/navigation_bar_home_long_press_title"
+            android:dialogTitle="@string/navigation_bar_home_long_press_title"
+            android:entries="@array/hardware_keys_action_entries"
+            android:entryValues="@array/hardware_keys_action_values"
+            android:defaultValue="-1"
+            app:useSimpleSummaryProvider="true" />
+
+        <com.android.settings.custom.preference.SystemSettingListPreference
+            android:key="key_home_double_tap_action"
+            android:title="@string/navigation_bar_home_double_tap_title"
+            android:dialogTitle="@string/navigation_bar_home_double_tap_title"
+            android:entries="@array/hardware_keys_action_entries"
+            android:entryValues="@array/hardware_keys_action_values"
+            android:defaultValue="0"
+            app:useSimpleSummaryProvider="true" />
+
+        <com.android.settings.custom.preference.SystemSettingListPreference
+            android:key="key_app_switch_long_press_action"
+            android:title="@string/navigation_bar_app_switch_long_press_title"
+            android:dialogTitle="@string/navigation_bar_app_switch_long_press_title"
+            android:entries="@array/hardware_keys_action_entries"
+            android:entryValues="@array/hardware_keys_action_values"
+            android:defaultValue="0"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
     <PreferenceCategory
         android:key="power_key"
         android:title="@string/hardware_keys_power_key_title">

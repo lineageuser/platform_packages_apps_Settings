@@ -215,7 +215,43 @@
         <SwitchPreferenceCompat
             android:key="charging_sounds_enabled"
             android:title="@string/charging_sounds_title"
-            android:order="-40"/>
+            android:order="-44"/>
+
+        <!-- Vibration of connecting and disconnecting a charger -->
+        <SwitchPreferenceCompat
+            android:key="charging_vibration_enabled"
+            android:title="@string/charging_vibration_title"
+            android:dependency="charging_sounds_enabled"
+            android:order="-43"
+            settings:controller="com.android.settings.notification.ChargingVibrationPreferenceController"/>
+
+        <!-- Sound and vibration also when a charger is disconnected -->
+        <SwitchPreferenceCompat
+            android:key="charging_disconnect_feedback"
+            android:title="@string/charging_disconnect_feedback_title"
+            android:summary="@string/charging_disconnect_feedback_summary"
+            android:dependency="charging_sounds_enabled"
+            android:order="-42"
+            settings:controller="com.android.settings.notification.ChargingDisconnectPreferenceController"/>
+
+        <!-- Sounds of connecting and disconnecting a charger -->
+        <com.android.settings.notification.ChargingStartedSoundPreference
+            android:key="charging_started_sound"
+            android:title="@string/charging_started_sound_title"
+            android:summary="@string/summary_placeholder"
+            android:ringtoneType="notification"
+            android:dependency="charging_sounds_enabled"
+            android:order="-41"
+            settings:controller="com.android.settings.notification.ChargingStartedSoundPreferenceController"/>
+
+        <com.android.settings.notification.ChargingStartedSoundPreference
+            android:key="wireless_charging_started_sound"
+            android:title="@string/wireless_charging_started_sound_title"
+            android:summary="@string/summary_placeholder"
+            android:ringtoneType="notification"
+            android:dependency="charging_sounds_enabled"
+            android:order="-40"
+            settings:controller="com.android.settings.notification.ChargingStartedSoundPreferenceController"/>
 
         <!-- Battery charged sound -->
         <com.android.settings.notification.ChargingCompleteSoundPreference

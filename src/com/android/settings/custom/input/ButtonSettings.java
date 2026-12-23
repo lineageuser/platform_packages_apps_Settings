@@ -10,6 +10,7 @@ import android.content.Context;
 import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.telephony.TelephonyManager;
+import android.view.WindowManagerPolicyConstants;
 
 import androidx.preference.ListPreference;
 import androidx.preference.Preference;
@@ -39,11 +40,21 @@ public class ButtonSettings extends CustomDashboardFragment {
             "torch_long_press_power_timeout";
     private static final String KEY_VOLUME_ANSWER_CALL = "volume_answer_call";
 
+    private static final String KEY_HOME_LONG_PRESS = "key_home_long_press_action";
+    private static final String[] NAVIGATION_BUTTON_KEYS = {
+            "key_back_long_press_action",
+            KEY_HOME_LONG_PRESS,
+            "key_home_double_tap_action",
+            "key_app_switch_long_press_action",
+    };
+
     /** ColumbusService detects the back taps. */
     private static final String QUICK_TAP_PACKAGE = "org.protonaosp.columbus";
 
     /** DeviceKeysConstants.Action.NOTHING / SPLIT_SCREEN */
     private static final String ACTION_NOTHING = "0";
+    /** The home button keeps the behavior of the system */
+    private static final String ACTION_DEFAULT = "-1";
     private static final String ACTION_SPLIT_SCREEN = "9";
 
     private Preference mQuickTapSensitivity;
@@ -62,6 +73,8 @@ public class ButtonSettings extends CustomDashboardFragment {
         removeSplitScreen(findPreference(KEY_EDGE_LONG_SWIPE));
         final ListPreference quickTapAction = findPreference(KEY_QUICK_TAP_ACTION);
         removeSplitScreen(quickTapAction);
+
+        setUpNavigationButtons(context);
 
         mQuickTapSensitivity = findPreference(KEY_QUICK_TAP_SENSITIVITY);
         if (hasQuickTap(context)) {
@@ -84,6 +97,32 @@ public class ButtonSettings extends CustomDashboardFragment {
         final TelephonyManager tm = context.getSystemService(TelephonyManager.class);
         if (tm == null || !tm.isVoiceCapable()) {
             findPreference(KEY_VOLUME_ANSWER_CALL).setVisible(false);
+        }
+    }
+
+    private void setUpNavigationButtons(Context context) {
+        final boolean threeButton = context.getResources().getInteger(
+                com.android.internal.R.integer.config_navBarInteractionMode)
+                == WindowManagerPolicyConstants.NAV_BAR_MODE_3BUTTON;
+        for (String key : NAVIGATION_BUTTON_KEYS) {
+            final ListPreference preference = findPreference(key);
+            removeSplitScreen(preference);
+            if (KEY_HOME_LONG_PRESS.equals(key)) {
+                final List<CharSequence> entries =
+                        new ArrayList<>(Arrays.asList(preference.getEntries()));
+                final List<CharSequence> values =
+                        new ArrayList<>(Arrays.asList(preference.getEntryValues()));
+                entries.add(0, context.getText(R.string.hardware_keys_action_default));
+                values.add(0, ACTION_DEFAULT);
+                preference.setEntries(entries.toArray(new CharSequence[0]));
+                preference.setEntryValues(values.toArray(new CharSequence[0]));
+            }
+            if (!threeButton) {
+                // There are no buttons with gesture navigation
+                preference.setEnabled(false);
+                preference.setSummaryProvider(null);
+                preference.setSummary(R.string.navigation_buttons_gesture_mode);
+            }
         }
     }
 

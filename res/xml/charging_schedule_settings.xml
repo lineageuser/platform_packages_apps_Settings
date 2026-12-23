@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: murikbmx
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="charging_schedule_settings"
+    android:title="@string/charging_schedule_title">
+
+    <com.android.settings.custom.preference.GlobalSettingListPreference
+        android:key="charging_schedule_mode"
+        android:title="@string/charging_schedule_mode_title"
+        android:dialogTitle="@string/charging_schedule_mode_title"
+        android:entries="@array/charging_schedule_mode_entries"
+        android:entryValues="@array/charging_schedule_mode_values"
+        android:defaultValue="0"
+        settings:useSimpleSummaryProvider="true" />
+
+    <Preference
+        android:key="charging_schedule_start"
+        android:title="@string/charging_schedule_start_title"
+        android:persistent="false" />
+
+    <Preference
+        android:key="charging_schedule_target"
+        android:title="@string/charging_schedule_target_title"
+        android:persistent="false" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="charging_schedule_footer"
+        android:title="@string/charging_schedule_footer"
+        settings:searchable="false" />
+</PreferenceScreen>

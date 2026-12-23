@@ -119,9 +119,15 @@
     <string name="panic_fingerprint_enroll">Зарегистрировать</string>
 
     <!-- Battery charged sound -->
+    <string name="charging_started_sound_title">Проводная зарядка</string>
+    <string name="wireless_charging_started_sound_title">Беспроводная зарядка</string>
+    <string name="charging_vibration_title">Вибросигнал зарядки</string>
+    <string name="charging_disconnect_feedback_title">Сигнал при отключении</string>
+    <string name="charging_disconnect_feedback_summary">Звук и вибрация также при отключении зарядки</string>
+    <string name="charging_started_sound_default">Стандартный</string>
     <string name="charging_complete_sound_title">Батарея заряжена</string>
     <string name="charging_complete_sound_when_limit">при %1$d%% (лимит заряда) и 100%%</string>
-    <string name="charging_complete_sound_when_full">при 100%%</string>
+    <string name="charging_complete_sound_when_full">при 100%</string>
     <string name="charging_complete_sound_silent">Без звука</string>
 
     <!-- Backup: system settings -->
@@ -166,4 +172,40 @@
         <item>Через 30 секунд</item>
         <item>Через 1 минуту</item>
     </string-array>
+
+    <!-- Battery info, one shot auto brightness, charging schedule, navigation buttons -->
+    <string name="battery_technology">Технология</string>
+    <string name="battery_health">Состояние</string>
+    <string name="battery_health_good">Хорошее</string>
+    <string name="battery_health_overheat">Перегрев</string>
+    <string name="battery_health_dead">Плохое</string>
+    <string name="battery_health_over_voltage">Перенапряжение</string>
+    <string name="battery_health_unspecified_failure">Неопределенная ошибка</string>
+    <string name="battery_health_cold">Холодная</string>
+    <string name="battery_health_unknown">Неизвестно</string>
+    <string name="battery_temperature">Температура</string>
+    <string name="battery_voltage">Напряжение</string>
+    <string name="battery_design_capacity">Расчетная емкость</string>
+    <string name="battery_design_capacity_summary">%1$d мА·ч</string>
+    <string name="battery_maximum_capacity">Максимальная емкость</string>
+    <string name="battery_maximum_capacity_summary">%1$d мА·ч (%2$d%%)</string>
+    <string name="auto_brightness_one_shot_title">Однократная автоматическая яркость</string>
+    <string name="auto_brightness_one_shot_summary">Регулировка яркости будет происходить только в момент включения экрана</string>
+    <string name="navigation_bar_back_long_press_title">Долгое нажатие «Назад»</string>
+    <string name="navigation_bar_home_long_press_title">Долгое нажатие «Домой»</string>
+    <string name="navigation_bar_home_double_tap_title">Двойное нажатие «Домой»</string>
+    <string name="navigation_bar_app_switch_long_press_title">Долгое нажатие «Недавние»</string>
+    <string name="charging_schedule_title">Зарядка по расписанию</string>
+    <string name="charging_schedule_mode_title">Расписание</string>
+    <string name="charging_schedule_mode_off">Выключено</string>
+    <string name="charging_schedule_mode_alarm">По будильнику</string>
+    <string name="charging_schedule_mode_custom">Своё время</string>
+    <string name="charging_schedule_start_title">Время начала</string>
+    <string name="charging_schedule_target_title">Зарядить к</string>
+    <string name="charging_schedule_limit_on">Не действует, пока включён лимит заряда</string>
+    <string name="charging_schedule_summary_custom">Полный заряд к %1$s</string>
+    <string name="charging_schedule_footer" formatted="false">Во время расписания батарея держится на 80% и дозаряжается до 100% перед нужным временем. В режиме «По будильнику» расписание начинается за 9 часов до ближайшего будильника. Если будильника нет, телефон заряжается как обычно.</string>
+    <string name="navigation_buttons_category_title">Кнопки навигации</string>
+    <string name="navigation_buttons_gesture_mode">Только при навигации тремя кнопками</string>
+    <string name="hardware_keys_action_default">Как в системе</string>
 </resources>
